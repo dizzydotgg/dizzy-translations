@@ -698,6 +698,7 @@
   "event.visibility.publish.withDrafts": "Body of the publish dialog when draft tournaments will be published too; their list follows the colon.",
   "event.visibility.unlist.action": "Button in the event's Details settings that takes a public event off the site's tournament lists, calendars and search. Anyone with its link can still open it and register.",
   "event.visibility.unlisted.badge": "Chip beside the Details heading while the event is unlisted: open to anyone with its link, but on none of the site's lists.",
+  "event.visibility.unlisted.until": "Under the List button of an unlisted event that is not over yet.",
   "event.yourRun.go": "Link to the tournament where the viewer's next set is.",
   "event.yourRun.on": "Label over the viewer's set that is being played now.",
   "event.yourRun.tbd": "In place of the viewer's next opponent while that is still being decided.",
