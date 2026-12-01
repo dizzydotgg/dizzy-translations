@@ -62,6 +62,7 @@
   "profile.email.moderation.description": "",
   "profile.email.order": "",
   "profile.email.order.description": "",
+  "profile.email.order.noPremium": "",
   "profile.email.policy": "",
   "profile.email.policy.description": "",
   "profile.email.signIn": "",

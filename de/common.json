@@ -70,6 +70,7 @@
   "common.avatar.hint.still": "",
   "common.avatar.label": "Avatar",
   "common.avatar.sleeping": "",
+  "common.avatar.sleeping.offSale": "",
   "common.bestOf": "Best of {n}",
   "common.board.caution.plain": "Diese Rangliste basiert auf dem aktuellen Rating.",
   "common.board.caution.takenOff": "Diese Rangliste basiert auf dem Rating abzüglich {n, plural, =1 {einer Abweichung} =2 {zweier Abweichungen} =3 {dreier Abweichungen} other {{n} Abweichungen}}.",

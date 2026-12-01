@@ -58,6 +58,7 @@
   "common.avatar.hint.still": "Hint under the profile picture upload slot for an account without Premium, which takes still images only.",
   "common.avatar.label": "Label of the profile picture upload slot.",
   "common.avatar.sleeping": "Shown after the word Sleeping under the profile picture upload, to someone whose Premium ended while they had an animated picture. A still is a picture that does not move.",
+  "common.avatar.sleeping.offSale": "Under the profile picture of someone whose Premium has ended, while Premium cannot be bought.",
   "common.bestOf": "How many games a set is played to at most: {n} is 1, 3, 5, 7 or 9. A set that is best of 5 is won by the first side to take 3 games.",
   "common.board.caution.plain": "What a board says about its own order when nothing is taken off the rating.",
   "common.board.caution.takenOff": "What a board says about its own order; {n} is how many deviations are taken off the rating before ranking. The four amounts a community can pick are spelled out as words; any other number is written as digits.",

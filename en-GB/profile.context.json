@@ -57,6 +57,7 @@
   "profile.email.dormancy": "Names the warning email sent before an unused account is removed. Signing in keeps the account.",
   "profile.email.heading": "Heading over the list of emails Dizzy sends, in a person's notification settings.",
   "profile.email.intro": "Sits above a list of the kinds of email Dizzy sends.",
+  "profile.email.order.noPremium": "What the 'Orders and refunds' emails are about, for someone who is not shown Premium.",
   "profile.email.policy": "Names the emails about a change to the Terms or the privacy notice, or about the site closing.",
   "profile.email.signIn": "Names the emails about signing in: confirming an address and resetting a password.",
   "profile.emailAddress.change": "Button beside the address. It opens a field for a new address.",
