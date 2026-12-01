@@ -1067,6 +1067,7 @@
   "tournament.set.dqTimer.cancel": "Cancel timer",
   "tournament.set.dqTimer.cancelHint": "Cancel the no-show countdown",
   "tournament.set.dqTimer.holds": "A DQ timer is running. Start and Report wait until it is cancelled or ruled on below.",
+  "tournament.set.dqTimer.holdsStart": "A DQ timer is running. An organiser has to start this set.",
   "tournament.set.dqTimer.running": "· DQ {name}",
   "tournament.set.dqTimer.startFor": "Start DQ timer for {name}",
   "tournament.set.dqTimer.startNamed": "DQ {name}",

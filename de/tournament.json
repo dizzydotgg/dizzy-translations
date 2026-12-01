@@ -1067,6 +1067,7 @@
   "tournament.set.dqTimer.cancel": "",
   "tournament.set.dqTimer.cancelHint": "",
   "tournament.set.dqTimer.holds": "",
+  "tournament.set.dqTimer.holdsStart": "",
   "tournament.set.dqTimer.running": "",
   "tournament.set.dqTimer.startFor": "",
   "tournament.set.dqTimer.startNamed": "",

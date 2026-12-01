@@ -1008,6 +1008,7 @@
   "tournament.set.dqTimer.cancel": "Button cancelling a no-show countdown.",
   "tournament.set.dqTimer.cancelHint": "Tooltip on the button cancelling a no-show countdown.",
   "tournament.set.dqTimer.holds": "Why Start and Report are disabled while a no-show countdown runs; its controls are at the foot of the set dialog.",
+  "tournament.set.dqTimer.holdsStart": "Under the Streamer's disabled Start button, while a no-show timer runs.",
   "tournament.set.dqTimer.running": "After a running no-show countdown: {name} will be disqualified when it ends. The leading dot separates it from the clock.",
   "tournament.set.dqTimer.startFor": "Accessible name of the button starting a no-show countdown for {name}.",
   "tournament.set.dqTimer.startNamed": "Button starting a no-show countdown for {name}; short, it sits in a row of sets.",

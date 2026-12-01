@@ -31708,6 +31708,12 @@
         "grain": "str",
         "attr": "",
         "element": ""
+      },
+      {
+        "file": "apps/web/components/events/stream-streamers.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
       }
     ]
   },
@@ -32954,6 +32960,67 @@
     "sites": [
       {
         "file": "apps/web/components/events/stream-side-switch.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.streamers.add": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/events/stream-streamers.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/components/events/stream-streamers.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.streamers.add.label": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/events/stream-streamers.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.streamers.add.submit": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/events/stream-streamers.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.streamers.label": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/events/stream-streamers.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.streamers.none": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/events/stream-streamers.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -59701,6 +59768,17 @@
       }
     ]
   },
+  "tournament.set.dqTimer.holdsStart": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/set-dialog-rail.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "tournament.set.dqTimer.running": {
     "accessibleName": false,
     "sites": [
@@ -60191,6 +60269,12 @@
         "element": ""
       },
       {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/set-dialog-rail.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/app/[lang]/[game]/t/[slug]/set-timer-row.tsx",
         "grain": "str",
         "attr": "",
@@ -60348,6 +60432,12 @@
   "tournament.set.stop": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/set-dialog-rail.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/web/app/[lang]/[game]/t/[slug]/set-dialog-rail.tsx",
         "grain": "str",
