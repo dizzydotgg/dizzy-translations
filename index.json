@@ -4847,6 +4847,17 @@
       }
     ]
   },
+  "common.hiddenFromPublic.note": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/hidden-from-public.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "common.home.band.boardOf": {
     "accessibleName": false,
     "sites": [
@@ -6967,6 +6978,23 @@
   "common.nav.openMenu": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/web/components/phone-menu.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "common.nav.playground": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/navigation.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/web/components/phone-menu.tsx",
         "grain": "str",
@@ -61046,6 +61074,12 @@
   "tournament.settings.node.rules": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/about-view.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/web/app/[lang]/[game]/t/[slug]/settings-panels.tsx",
         "grain": "str",
