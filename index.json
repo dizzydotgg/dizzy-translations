@@ -28534,6 +28534,28 @@
       }
     ]
   },
+  "event.overlay.mark.losers": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/overlay/side-mark.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.overlay.mark.winners": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/overlay/side-mark.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "event.overlay.nowPlaying": {
     "accessibleName": false,
     "sites": [
@@ -32505,6 +32527,39 @@
       }
     ]
   },
+  "event.streamControl.lastSet": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/events/stream-last-set.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.streamControl.lastSet.dq": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/events/stream-last-set.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.streamControl.lastSet.noScore": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/events/stream-last-set.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "event.streamControl.moveDown": {
     "accessibleName": false,
     "sites": [
@@ -32636,7 +32691,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/components/events/stream-control-room.tsx",
+        "file": "apps/web/components/events/queue-entry-location.ts",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -32654,6 +32709,72 @@
       },
       {
         "file": "apps/web/app/[lang]/(control)/control/stream/[handle]/page.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.streamOverlays.about.nowPlaying": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/stream-overlay-urls.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.streamOverlays.about.overview": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/stream-overlay-urls.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.streamOverlays.about.rank": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/stream-overlay-urls.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.streamOverlays.about.scoreboard": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/stream-overlay-urls.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.streamOverlays.about.stage": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/stream-overlay-urls.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.streamOverlays.about.upcoming": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/stream-overlay-urls.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -47425,6 +47546,12 @@
       },
       {
         "file": "apps/web/app/[lang]/playground/playground-tour-steps.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/components/events/stream-last-set.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
