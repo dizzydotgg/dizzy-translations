@@ -43310,6 +43310,50 @@
       }
     ]
   },
+  "profile.look.card.firstFrost": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "packages/domain/src/card-style.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "profile.look.card.firstFrost.about": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "packages/domain/src/card-style.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "profile.look.card.foil": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "packages/domain/src/card-style.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "profile.look.card.foil.about": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "packages/domain/src/card-style.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "profile.look.card.halftone": {
     "accessibleName": false,
     "sites": [
@@ -43337,6 +43381,28 @@
     "sites": [
       {
         "file": "apps/web/app/[lang]/profile/card-style-field.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "profile.look.card.oldGuard": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "packages/domain/src/card-style.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "profile.look.card.oldGuard.about": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "packages/domain/src/card-style.ts",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -43399,6 +43465,28 @@
     ]
   },
   "profile.look.card.signal.about": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "packages/domain/src/card-style.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "profile.look.card.slugger": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "packages/domain/src/card-style.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "profile.look.card.slugger.about": {
     "accessibleName": false,
     "sites": [
       {
