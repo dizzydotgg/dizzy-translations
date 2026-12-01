@@ -43445,6 +43445,28 @@
       }
     ]
   },
+  "profile.look.card.constellation": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "packages/domain/src/card-style.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "profile.look.card.constellation.about": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "packages/domain/src/card-style.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "profile.look.card.dizzyTeam": {
     "accessibleName": false,
     "sites": [
@@ -43655,28 +43677,6 @@
     ]
   },
   "profile.look.card.signal.about": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "packages/domain/src/card-style.ts",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "profile.look.card.slugger": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "packages/domain/src/card-style.ts",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "profile.look.card.slugger.about": {
     "accessibleName": false,
     "sites": [
       {
