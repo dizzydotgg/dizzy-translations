@@ -43929,6 +43929,23 @@
       }
     ]
   },
+  "profile.look.getPremium": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/profile/card-style-field.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/profile/profile-look-fields.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "profile.look.help": {
     "accessibleName": false,
     "sites": [
@@ -43982,6 +43999,23 @@
   "profile.look.title": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/web/app/[lang]/profile/profile-look-fields.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "profile.look.trying": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/profile/card-style-field.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/web/app/[lang]/profile/profile-look-fields.tsx",
         "grain": "str",
