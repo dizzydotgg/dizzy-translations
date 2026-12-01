@@ -698,6 +698,7 @@
   "event.visibility.publish.withDrafts": "These draft tournaments go public with the event:",
   "event.visibility.unlist.action": "Unlist",
   "event.visibility.unlisted.badge": "Unlisted",
+  "event.visibility.unlisted.until": "Shown in lists once every tournament is complete.",
   "event.yourRun.go": "Go to the tournament",
   "event.yourRun.on": "You're on",
   "event.yourRun.tbd": "Opponent still to be decided",
