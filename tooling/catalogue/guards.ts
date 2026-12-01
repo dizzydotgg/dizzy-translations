@@ -503,6 +503,7 @@ function analyse(
   } catch (error) {
     report(
       "icu",
+      // eslint-disable-next-line dizzy/raw-error-message -- catalogue tooling: the developer running it reads the parser's own words
       `does not parse: the curly braces or tags don't add up. Check every { has a matching } (${error instanceof Error ? error.message : String(error)})`
     );
     return undefined;
