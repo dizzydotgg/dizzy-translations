@@ -43383,7 +43383,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/components/admit-one-stub.tsx",
+        "file": "apps/web/components/card-styles/admit-one/stub.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -43394,7 +43394,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/components/admit-one-stub.tsx",
+        "file": "apps/web/components/card-styles/admit-one/stub.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -43600,6 +43600,39 @@
     ]
   },
   "profile.look.card.ripple.about": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "packages/domain/src/card-style.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "profile.look.card.section.premium": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "packages/domain/src/card-style.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "profile.look.card.section.secret": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "packages/domain/src/card-style.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "profile.look.card.section.unlockable": {
     "accessibleName": false,
     "sites": [
       {
