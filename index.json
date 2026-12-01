@@ -1810,6 +1810,17 @@
       }
     ]
   },
+  "common.avatar.sleeping.offSale": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/avatar-uploader.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "common.bestOf": {
     "accessibleName": false,
     "sites": [
@@ -37285,6 +37296,23 @@
         "grain": "str",
         "attr": "",
         "element": ""
+      },
+      {
+        "file": "packages/domain/src/premium.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "notifications.category.account.noPremium": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "packages/domain/src/premium.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
       }
     ]
   },
@@ -42294,6 +42322,23 @@
         "grain": "str",
         "attr": "",
         "element": ""
+      },
+      {
+        "file": "packages/domain/src/premium.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "profile.email.order.noPremium": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "packages/domain/src/premium.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
       }
     ]
   },
@@ -42771,6 +42816,12 @@
   "profile.identity.handle": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/web/app/[lang]/profile/identity-form.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/web/app/[lang]/profile/identity-form.tsx",
         "grain": "str",

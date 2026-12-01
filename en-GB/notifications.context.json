@@ -12,6 +12,7 @@
   "notifications.bell.unreadCount": "Read by screen readers on a group of notifications: how many in it have not been read.",
   "notifications.category.account": "Push notification setting: notices about the reader's own account.",
   "notifications.category.account.description": "Under the Your account setting. Premium is the paid cosmetic upgrade, bought as a block of time that does not renew.",
+  "notifications.category.account.noPremium": "What the 'Your account' notifications are about, for someone who is not shown Premium.",
   "notifications.category.announcement": "Push notification setting: messages from organisers.",
   "notifications.category.announcement.description": "Under the Announcements setting.",
   "notifications.category.checkInOpen": "Push notification setting.",

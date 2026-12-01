@@ -62,6 +62,7 @@
   "profile.email.moderation.description": "A moderator's decision about your account or something you posted.",
   "profile.email.order": "Orders and refunds",
   "profile.email.order.description": "When you pay an entry fee or buy Premium, and when either is refunded.",
+  "profile.email.order.noPremium": "When you pay an entry fee, and when it is refunded.",
   "profile.email.policy": "Changes to Dizzy",
   "profile.email.policy.description": "When the Terms or the privacy notice change, or if Dizzy closes.",
   "profile.email.signIn": "Signing in",

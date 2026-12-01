@@ -70,6 +70,7 @@
   "common.avatar.hint.still": "Square works best (e.g. 512×512). PNG, JPEG or WebP, up to 5 MB.",
   "common.avatar.label": "Profile picture",
   "common.avatar.sleeping": "Your animated picture is kept, and shows its first frame until you buy more time. You can upload a still in its place.",
+  "common.avatar.sleeping.offSale": "Your animated picture is kept, and shows its first frame. You can upload a still in its place.",
   "common.bestOf": "Best of {n}",
   "common.board.caution.plain": "This board ranks on the rating as it stands.",
   "common.board.caution.takenOff": "This board ranks on the rating with {n, plural, =1 {one deviation} =2 {two deviations} =3 {three deviations} other {{n} deviations}} taken off.",

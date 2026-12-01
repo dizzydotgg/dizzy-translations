@@ -12,6 +12,7 @@
   "notifications.bell.unreadCount": "{n, number} unread",
   "notifications.category.account": "Your account",
   "notifications.category.account.description": "Your Premium is about to end or has ended, or a moderator removed something you posted.",
+  "notifications.category.account.noPremium": "A moderator removed something you posted.",
   "notifications.category.announcement": "Announcements",
   "notifications.category.announcement.description": "Messages from the organisers of events you've entered.",
   "notifications.category.checkInOpen": "Check-in open",
