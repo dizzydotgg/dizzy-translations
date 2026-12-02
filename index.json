@@ -416,12 +416,6 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-drawer.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
         "file": "apps/web/components/panels/rail-shell.tsx",
         "grain": "str",
         "attr": "",
@@ -14472,12 +14466,6 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/page.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
         "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/stats-hero.tsx",
         "grain": "str",
         "attr": "",
@@ -16837,7 +16825,7 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-overlay.tsx",
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-panel.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -16854,7 +16842,7 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-overlay.tsx",
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-panel.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -16871,7 +16859,7 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-overlay.tsx",
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-panel.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -16888,7 +16876,24 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-matchups.tsx",
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-panel.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/matchup-chart.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "community.stats.character.close": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-panel.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -16897,59 +16902,19 @@
   },
   "community.stats.character.column.player": {
     "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-overlay.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
+    "sites": []
   },
   "community.stats.character.column.rate": {
     "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-matchups.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-overlay.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
+    "sites": []
   },
   "community.stats.character.column.record": {
     "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-matchups.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-overlay.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
+    "sites": []
   },
   "community.stats.character.column.stage": {
     "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-matchups.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
+    "sites": []
   },
   "community.stats.character.matchupNone": {
     "accessibleName": false,
@@ -16992,12 +16957,6 @@
         "grain": "str",
         "attr": "",
         "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-matchups.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
       }
     ]
   },
@@ -17011,7 +16970,7 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-overlay.tsx",
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-panel.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -17028,7 +16987,7 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-matchups.tsx",
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-panel.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -17045,7 +17004,7 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-overlay.tsx",
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-panel.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -17060,12 +17019,6 @@
         "grain": "str",
         "attr": "",
         "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-matchups.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
       }
     ]
   },
@@ -17077,37 +17030,18 @@
         "grain": "str",
         "attr": "",
         "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/usage-chart.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
       }
     ]
   },
   "community.stats.character.period": {
     "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/usage-chart.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
+    "sites": []
   },
   "community.stats.character.rateRecord": {
     "accessibleName": false,
     "sites": [
       {
         "file": "apps/mobile/components/stats-characters.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-overlay.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -17122,12 +17056,6 @@
         "grain": "str",
         "attr": "",
         "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-overlay.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
       }
     ]
   },
@@ -17139,9 +17067,14 @@
         "grain": "str",
         "attr": "",
         "element": ""
-      },
+      }
+    ]
+  },
+  "community.stats.character.unfaced": {
+    "accessibleName": false,
+    "sites": [
       {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-matchups.tsx",
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-panel.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -17158,13 +17091,7 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-overlay.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/usage-chart.tsx",
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-panel.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -17173,25 +17100,11 @@
   },
   "community.stats.character.usageByMonth": {
     "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-overlay.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
+    "sites": []
   },
   "community.stats.character.usageByQuarter": {
     "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-overlay.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
+    "sites": []
   },
   "community.stats.character.usageOf": {
     "accessibleName": false,
@@ -17203,13 +17116,7 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-overlay.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/usage-chart.tsx",
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-panel.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -17224,12 +17131,6 @@
         "grain": "str",
         "attr": "",
         "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-overlay.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
       }
     ]
   },
@@ -17238,12 +17139,6 @@
     "sites": [
       {
         "file": "apps/mobile/components/stats-character-matchups.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-matchups.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -17260,7 +17155,7 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-overlay.tsx",
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-panel.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -17293,20 +17188,35 @@
     "accessibleName": false,
     "sites": []
   },
+  "community.stats.characters.chartNone": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/matchup-chart.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "community.stats.characters.chartNote": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/matchup-chart.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "community.stats.characters.column.character": {
     "accessibleName": false,
     "sites": []
   },
   "community.stats.characters.column.entries": {
     "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/usage-chart.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
+    "sites": []
   },
   "community.stats.characters.column.usage": {
     "accessibleName": false,
@@ -17415,6 +17325,12 @@
         "grain": "str",
         "attr": "",
         "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/record-holders.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
       }
     ]
   },
@@ -17427,6 +17343,12 @@
     "sites": [
       {
         "file": "apps/mobile/components/stats-head-to-heads.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/record-holders.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -17541,6 +17463,12 @@
     "sites": [
       {
         "file": "apps/mobile/components/stats-head-to-heads.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/record-holders.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -17773,6 +17701,17 @@
       }
     ]
   },
+  "community.stats.records.bestRun": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/record-holders.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "community.stats.records.biggestUpsets": {
     "accessibleName": false,
     "sites": [
@@ -17830,6 +17769,23 @@
       }
     ]
   },
+  "community.stats.records.fromSeed": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/record-holders.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/record-holders.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "community.stats.records.head.factor": {
     "accessibleName": false,
     "sites": []
@@ -17874,6 +17830,17 @@
     "accessibleName": false,
     "sites": []
   },
+  "community.stats.records.headToHead": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/record-holders.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "community.stats.records.hiddenPlayer": {
     "accessibleName": false,
     "sites": [
@@ -17908,9 +17875,37 @@
       }
     ]
   },
+  "community.stats.records.leads": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/record-holders.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "community.stats.records.level": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/record-holders.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "community.stats.records.longestStreak": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/record-holders.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "packages/domain/src/stats-records.ts",
         "grain": "str",
@@ -17935,6 +17930,17 @@
     "sites": [
       {
         "file": "packages/domain/src/stats-records.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "community.stats.records.noRuns": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/record-holders.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -18034,6 +18040,12 @@
         "grain": "str",
         "attr": "",
         "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/record-holders.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
       }
     ]
   },
@@ -18121,12 +18133,6 @@
       },
       {
         "file": "apps/mobile/components/stats-characters.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/page.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
