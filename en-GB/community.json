@@ -259,6 +259,8 @@
   "community.stats.headToHeads.note": "The most-played pairs, from {n} Sets. Records in Sets, leader first.",
   "community.stats.headToHeads.pairs": "Most-played pairs",
   "community.stats.headToHeads.sets": "{n, plural, one {# Set} other {# Sets}}",
+  "community.stats.matchup.latest": "The latest {shown, number} of {total, plural, one {# Set} other {# Sets}}",
+  "community.stats.matchup.title": "{character} vs {opponent}",
   "community.stats.matchups.empty": "{name} has met nobody {n} times or more in what this board counts yet.",
   "community.stats.matchups.mostPlayed": "Most played",
   "community.stats.matchups.mostPlayedLine": "{record} over {sets, plural, one {# Set} other {# Sets}}",

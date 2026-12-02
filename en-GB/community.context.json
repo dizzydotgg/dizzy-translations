@@ -259,6 +259,8 @@
   "community.stats.headToHeads.note": "Line under the list of pairs: what it counts and how each record reads.",
   "community.stats.headToHeads.pairs": "Heading of the list of pairs.",
   "community.stats.headToHeads.sets": "How many Sets a pair has played.",
+  "community.stats.matchup.latest": "Under the list in the matchup dialog when it shows only the newest Sets of a longer history.",
+  "community.stats.matchup.title": "Title of the dialog that lists the Sets two characters met in. Also names a cell of the matchup chart for a screen reader.",
   "community.stats.matchups.empty": "Shown in place of a player's Matchups when nobody meets the minimum number of Sets.",
   "community.stats.matchups.mostPlayed": "Caption over the opponent a player has met most often, the first of their Matchups.",
   "community.stats.matchups.mostPlayedLine": "Under the opponent a player has met most often: their record, then how many Sets it is over.",
