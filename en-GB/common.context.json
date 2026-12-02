@@ -304,7 +304,6 @@
   "common.home.eventsPlayed": "Beside a number drawn separately just before it: how many of this community's events the viewer played in.",
   "common.home.findEvents": "Button to the game's list of tournaments, shown when the viewer has entered nothing.",
   "common.home.findPlayer": "Button taking the viewer to link their account to the player record they compete as.",
-  "common.home.first.allUpcoming": "Button on a new player's home page, under a short list of events: opens the full list of upcoming events.",
   "common.home.first.communities": "Section heading on a new player's home page, over communities with an event coming up that they do not follow.",
   "common.home.first.enterAnother": "Section heading on a new player's home page, shown once they have entered an event: more events they could enter.",
   "common.home.first.moreEvents": "Section heading on a new player's home page, shown when they have entered nothing: more events under the one offered first.",
