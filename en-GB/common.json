@@ -336,7 +336,6 @@
   "common.home.eventsPlayed": "{n, plural, one {event played} other {events played}}",
   "common.home.findEvents": "Find events",
   "common.home.findPlayer": "Find your player",
-  "common.home.first.allUpcoming": "All upcoming events",
   "common.home.first.communities": "Communities to join",
   "common.home.first.enterAnother": "Enter another",
   "common.home.first.moreEvents": "More events",
