@@ -4906,6 +4906,12 @@
     "accessibleName": false,
     "sites": [
       {
+        "file": "apps/mobile/components/home/timeline.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/components/home/band.tsx",
         "grain": "str",
         "attr": "",
@@ -4916,6 +4922,12 @@
   "common.home.band.form": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/mobile/components/home/timeline.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/web/components/home/band.tsx",
         "grain": "str",
@@ -4938,6 +4950,12 @@
   "common.home.band.rating": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/mobile/components/home/timeline.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/web/components/home/band.tsx",
         "grain": "str",
@@ -4972,7 +4990,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/mobile/app/(tabs)/index.tsx",
+        "file": "apps/mobile/components/home/timeline.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -4989,7 +5007,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/mobile/app/(tabs)/index.tsx",
+        "file": "apps/mobile/components/home/timeline.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -5006,7 +5024,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/mobile/app/(tabs)/index.tsx",
+        "file": "apps/mobile/components/home/timeline.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -5082,6 +5100,12 @@
   "common.home.climbs.title": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/mobile/components/home/timeline.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/web/components/me-home.tsx",
         "grain": "str",
@@ -5248,6 +5272,12 @@
     "accessibleName": false,
     "sites": [
       {
+        "file": "apps/mobile/components/home/first-event.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/components/home/first-event.tsx",
         "grain": "str",
         "attr": "",
@@ -5258,6 +5288,12 @@
   "common.home.first.enterAnother": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/mobile/components/home/first-event.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/web/components/home/first-event.tsx",
         "grain": "str",
@@ -5270,6 +5306,12 @@
     "accessibleName": false,
     "sites": [
       {
+        "file": "apps/mobile/components/home/first-event.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/components/home/first-event.tsx",
         "grain": "str",
         "attr": "",
@@ -5280,6 +5322,12 @@
   "common.home.first.nextIn": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/mobile/components/home/first-event.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/web/components/home/first-event.tsx",
         "grain": "str",
@@ -5292,6 +5340,12 @@
     "accessibleName": false,
     "sites": [
       {
+        "file": "apps/mobile/components/home/first-event.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/components/home/first-event.tsx",
         "grain": "str",
         "attr": "",
@@ -5302,6 +5356,12 @@
   "common.home.first.openToEnter": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/mobile/components/home/first-event.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/web/components/home/first-event.tsx",
         "grain": "str",
@@ -5314,6 +5374,12 @@
     "accessibleName": false,
     "sites": [
       {
+        "file": "apps/mobile/components/home/first-event.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/components/home/first-event.tsx",
         "grain": "str",
         "attr": "",
@@ -5324,6 +5390,12 @@
   "common.home.first.register": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/mobile/components/home/event-cards.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/web/components/home/event-cards.tsx",
         "grain": "str",
@@ -5504,6 +5576,12 @@
     "accessibleName": false,
     "sites": [
       {
+        "file": "apps/mobile/components/home/timeline.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/components/home/band.tsx",
         "grain": "str",
         "attr": "",
@@ -5520,12 +5598,6 @@
   "common.home.live": {
     "accessibleName": false,
     "sites": [
-      {
-        "file": "apps/mobile/app/(tabs)/index.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
       {
         "file": "apps/mobile/app/(tabs)/index.tsx",
         "grain": "str",
@@ -5573,7 +5645,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/mobile/app/(tabs)/index.tsx",
+        "file": "apps/mobile/components/home/timeline.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -5601,6 +5673,12 @@
   "common.home.of": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/mobile/components/home/timeline.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/mobile/components/rank-ladder.tsx",
         "grain": "str",
@@ -5647,6 +5725,12 @@
     "accessibleName": false,
     "sites": [
       {
+        "file": "apps/mobile/components/home/timeline.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/components/home/recent-events.tsx",
         "grain": "str",
         "attr": "",
@@ -5657,6 +5741,12 @@
   "common.home.recent.title": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/mobile/components/home/timeline.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/web/components/home/recent-events.tsx",
         "grain": "str",
@@ -5691,6 +5781,12 @@
     "accessibleName": false,
     "sites": [
       {
+        "file": "apps/mobile/components/home/timeline.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/components/home/recent-events.tsx",
         "grain": "str",
         "attr": "",
@@ -5718,6 +5814,12 @@
   "common.home.timeline.entrants": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/mobile/components/home/timeline.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/web/components/home/recent-events.tsx",
         "grain": "str",
@@ -5853,6 +5955,12 @@
     "accessibleName": false,
     "sites": [
       {
+        "file": "apps/mobile/components/home/event-cards.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/components/home/event-cards.tsx",
         "grain": "str",
         "attr": "",
@@ -5897,6 +6005,12 @@
   "common.home.timeline.undated": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/mobile/components/home/timeline.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/web/components/home/recent-events.tsx",
         "grain": "str",
@@ -6015,6 +6129,12 @@
     "accessibleName": false,
     "sites": [
       {
+        "file": "apps/mobile/components/home/timeline.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/components/home/board-tower.tsx",
         "grain": "str",
         "attr": "",
@@ -6026,6 +6146,12 @@
     "accessibleName": false,
     "sites": [
       {
+        "file": "apps/mobile/components/home/timeline.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/components/home/board-tower.tsx",
         "grain": "str",
         "attr": "",
@@ -6036,6 +6162,12 @@
   "common.home.via": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/mobile/components/home/event-cards.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/web/components/home/event-cards.tsx",
         "grain": "str",
@@ -25097,6 +25229,12 @@
     "accessibleName": false,
     "sites": [
       {
+        "file": "apps/mobile/components/home/event-cards.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/app/[lang]/events/[slug]/audience-zones.tsx",
         "grain": "str",
         "attr": "",
@@ -34801,25 +34939,11 @@
   },
   "mobile.home.form": {
     "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/mobile/app/(tabs)/index.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
+    "sites": []
   },
   "mobile.home.next.empty": {
     "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/mobile/app/(tabs)/index.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
+    "sites": []
   },
   "mobile.home.played": {
     "accessibleName": false,
@@ -34836,7 +34960,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/mobile/app/(tabs)/index.tsx",
+        "file": "apps/mobile/components/home/timeline.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -34845,25 +34969,11 @@
   },
   "mobile.home.recentSets": {
     "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/mobile/app/(tabs)/index.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
+    "sites": []
   },
   "mobile.home.seed": {
     "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/mobile/app/(tabs)/index.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
+    "sites": []
   },
   "mobile.home.signIn": {
     "accessibleName": false,
@@ -34878,14 +34988,7 @@
   },
   "mobile.home.trend": {
     "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/mobile/app/(tabs)/index.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
+    "sites": []
   },
   "mobile.ladder.more": {
     "accessibleName": false,
