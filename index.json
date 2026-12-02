@@ -17212,17 +17212,6 @@
       }
     ]
   },
-  "community.stats.characters.chartNote": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/matchup-chart.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
   "community.stats.characters.column.character": {
     "accessibleName": false,
     "sites": []
@@ -17268,23 +17257,6 @@
     "sites": [
       {
         "file": "packages/domain/src/stats-characters.ts",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "community.stats.characters.usageNote": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/mobile/components/stats-characters.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-tiles.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -17946,18 +17918,6 @@
   "community.stats.records.note.biggestUpsets": {
     "accessibleName": false,
     "sites": [
-      {
-        "file": "apps/mobile/components/stats-upsets.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/biggest-upsets.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
       {
         "file": "packages/domain/src/stats-records.ts",
         "grain": "str",
