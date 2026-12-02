@@ -14198,6 +14198,12 @@
     "accessibleName": false,
     "sites": [
       {
+        "file": "apps/mobile/app/(tabs)/scene.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/app/[lang]/c/community-table.tsx",
         "grain": "str",
         "attr": "",
@@ -14231,6 +14237,12 @@
   "community.activity.none": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/mobile/app/(tabs)/scene.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/web/app/[lang]/c/community-table.tsx",
         "grain": "str",
@@ -15084,6 +15096,12 @@
     "accessibleName": false,
     "sites": [
       {
+        "file": "apps/mobile/app/(tabs)/scene.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/components/community-directory.tsx",
         "grain": "str",
         "attr": "",
@@ -15117,6 +15135,12 @@
     "accessibleName": false,
     "sites": [
       {
+        "file": "apps/mobile/app/(tabs)/scene.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/app/[lang]/c/community-table.tsx",
         "grain": "str",
         "attr": "",
@@ -15145,6 +15169,12 @@
   "community.directory.search": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/mobile/app/(tabs)/scene.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/web/app/[lang]/c/community-table.tsx",
         "grain": "str",
@@ -36282,12 +36312,6 @@
   "mobile.scope.search": {
     "accessibleName": false,
     "sites": [
-      {
-        "file": "apps/mobile/app/(tabs)/scene.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
       {
         "file": "apps/mobile/app/(tabs)/scene.tsx",
         "grain": "str",
