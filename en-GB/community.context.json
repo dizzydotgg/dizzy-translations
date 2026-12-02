@@ -307,7 +307,6 @@
   "community.stats.records.longestStreak": "Name of the record for the most Sets won in a row.",
   "community.stats.records.mostSets": "Name of the record for the most Sets played. A Set is a match of several games.",
   "community.stats.records.mostTitles": "Name of the record for the most Tournament wins (first places).",
-  "community.stats.records.noRuns": "Shown on the Best run card when nobody on the board has finished above their seed.",
   "community.stats.records.note.biggestUpsets": "Line under the Biggest upsets heading, saying how an upset is measured.",
   "community.stats.records.note.highestRating": "Line under the Highest ranked figure heading, saying what it counts.",
   "community.stats.records.note.longestStreak": "Line under the Longest Set win streak heading, saying what it counts.",

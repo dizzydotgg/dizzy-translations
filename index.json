@@ -7367,7 +7367,7 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/stats-hero.tsx",
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/page.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -14472,13 +14472,7 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/stats-hero.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/stats-hero.tsx",
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/season-picker.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -14542,7 +14536,7 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/stats-hero.tsx",
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/season-picker.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -17352,12 +17346,6 @@
         "grain": "str",
         "attr": "",
         "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/record-holders.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
       }
     ]
   },
@@ -17942,17 +17930,6 @@
       }
     ]
   },
-  "community.stats.records.noRuns": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/record-holders.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
   "community.stats.records.note.biggestUpsets": {
     "accessibleName": false,
     "sites": [
@@ -18139,12 +18116,6 @@
       },
       {
         "file": "apps/mobile/components/stats-characters.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/stats-hero.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
