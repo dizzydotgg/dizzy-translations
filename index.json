@@ -7321,6 +7321,12 @@
         "element": ""
       },
       {
+        "file": "apps/web/components/community/community-identity.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/components/navigation.tsx",
         "grain": "str",
         "attr": "",
@@ -7356,6 +7362,12 @@
         "element": ""
       },
       {
+        "file": "apps/web/components/community/community-identity.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/components/navigation.tsx",
         "grain": "str",
         "attr": "",
@@ -7373,6 +7385,12 @@
         "element": ""
       },
       {
+        "file": "apps/web/components/community/community-identity.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/components/navigation.tsx",
         "grain": "str",
         "attr": "",
@@ -7385,6 +7403,12 @@
     "sites": [
       {
         "file": "apps/web/app/[lang]/not-found.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/components/community/community-identity.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -16694,6 +16718,12 @@
     "accessibleName": false,
     "sites": [
       {
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/players/community-board.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/components/community/community-rail.tsx",
         "grain": "str",
         "attr": "",
@@ -16822,6 +16852,17 @@
       },
       {
         "file": "apps/web/lib/season-options.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "community.sections.label": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/community/community-identity.tsx",
         "grain": "str",
         "attr": "",
         "element": ""

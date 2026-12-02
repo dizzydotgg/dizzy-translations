@@ -203,6 +203,7 @@
   "community.reading.label": "Accessible name of the switch between a board's readings.",
   "community.reading.panel": "Switch between a board's readings: the side-by-side comparison.",
   "community.reading.powerRanking": "Switch between a board's readings: the community's own ranking.",
+  "community.sections.label": "Screen-reader name of the row of tabs under a community's name on a phone (Rankings, Upcoming, Tournaments). {name} is the community.",
   "community.stats.character.belowFloor": "Under the Win rate tile when the character has too few logged games for a rate; the record shows instead.",
   "community.stats.character.bestPlayers": "Heading of the character overlay's list of the players with the best record on the character.",
   "community.stats.character.bestStage": "Headline tile: the stage the character wins most on, from the game floor.",
