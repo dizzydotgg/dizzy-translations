@@ -5010,12 +5010,6 @@
         "grain": "str",
         "attr": "",
         "element": ""
-      },
-      {
-        "file": "apps/web/components/home/band.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
       }
     ]
   },
@@ -5240,6 +5234,127 @@
       }
     ]
   },
+  "common.home.first.allUpcoming": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/home/first-event.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "common.home.first.communities": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/home/first-event.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "common.home.first.enterAnother": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/home/first-event.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "common.home.first.moreEvents": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/home/first-event.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "common.home.first.nextIn": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/home/first-event.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "common.home.first.nothingOpen": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/home/first-event.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "common.home.first.openToEnter": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/home/first-event.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "common.home.first.ranking": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/home/first-event.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "common.home.first.register": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/home/first-event.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "common.home.first.registerFor": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/home/first-event.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "common.home.first.youreIn": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/home/first-event.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "common.home.follow": {
     "accessibleName": false,
     "sites": [
@@ -5453,6 +5568,12 @@
         "element": ""
       },
       {
+        "file": "apps/web/components/home/first-event.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/components/home/timeline.tsx",
         "grain": "str",
         "attr": "",
@@ -5528,6 +5649,12 @@
         "element": ""
       },
       {
+        "file": "apps/web/components/home/first-event.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/components/home/timeline.tsx",
         "grain": "str",
         "attr": "",
@@ -5588,6 +5715,12 @@
   "common.home.timeline.entered": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/web/components/home/first-event.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/web/components/home/timeline.tsx",
         "grain": "str",
@@ -5705,6 +5838,12 @@
     "accessibleName": false,
     "sites": [
       {
+        "file": "apps/web/components/home/first-event.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/components/home/timeline.tsx",
         "grain": "str",
         "attr": "",
@@ -5715,6 +5854,12 @@
   "common.home.timeline.seed": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/web/components/home/first-event.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/web/components/home/timeline.tsx",
         "grain": "str",
