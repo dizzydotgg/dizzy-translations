@@ -7241,6 +7241,12 @@
         "element": ""
       },
       {
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/stats-hero.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/app/[lang]/not-found.tsx",
         "grain": "str",
         "attr": "",
@@ -14334,7 +14340,7 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/characters-section.tsx",
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/page.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -17129,37 +17135,39 @@
       }
     ]
   },
-  "community.stats.characters.caption": {
+  "community.stats.characters.bestPlayer": {
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/characters-view.tsx",
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-tiles.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
       }
     ]
   },
-  "community.stats.characters.column.character": {
+  "community.stats.characters.bestRate": {
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/characters-view.tsx",
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-tiles.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
       }
     ]
+  },
+  "community.stats.characters.caption": {
+    "accessibleName": false,
+    "sites": []
+  },
+  "community.stats.characters.column.character": {
+    "accessibleName": false,
+    "sites": []
   },
   "community.stats.characters.column.entries": {
     "accessibleName": false,
     "sites": [
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/characters-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
       {
         "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/usage-chart.tsx",
         "grain": "str",
@@ -17170,14 +17178,7 @@
   },
   "community.stats.characters.column.usage": {
     "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/characters-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
+    "sites": []
   },
   "community.stats.characters.coverage": {
     "accessibleName": false,
@@ -17189,7 +17190,7 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/characters-view.tsx",
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-tiles.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -17228,7 +17229,7 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/characters-view.tsx",
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-tiles.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -17245,7 +17246,7 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/characters-view.tsx",
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-tiles.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -17260,12 +17261,6 @@
         "grain": "str",
         "attr": "",
         "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/head-to-heads-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
       }
     ]
   },
@@ -17274,12 +17269,6 @@
     "sites": [
       {
         "file": "apps/mobile/components/stats-head-to-heads.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/head-to-heads-view.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -17294,43 +17283,18 @@
         "grain": "str",
         "attr": "",
         "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/head-to-heads-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/head-to-heads-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
       }
     ]
   },
   "community.stats.headToHeads.crosstable": {
     "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/head-to-heads-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
+    "sites": []
   },
   "community.stats.headToHeads.empty": {
     "accessibleName": false,
     "sites": [
       {
         "file": "apps/mobile/components/stats-head-to-heads.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/head-to-heads-view.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -17342,12 +17306,6 @@
     "sites": [
       {
         "file": "apps/mobile/components/stats-head-to-heads.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/head-to-heads-filters.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -17368,12 +17326,6 @@
         "grain": "str",
         "attr": "",
         "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/head-to-heads-filters.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
       }
     ]
   },
@@ -17388,12 +17340,6 @@
       },
       {
         "file": "apps/mobile/components/stats-head-to-heads.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/head-to-heads-filters.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -17414,48 +17360,16 @@
         "grain": "str",
         "attr": "",
         "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/head-to-heads-filters.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
       }
     ]
   },
   "community.stats.headToHeads.head.lastMet": {
     "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/head-to-heads-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/head-to-heads-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/head-to-heads-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
+    "sites": []
   },
   "community.stats.headToHeads.head.pair": {
     "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/head-to-heads-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
+    "sites": []
   },
   "community.stats.headToHeads.lastMet": {
     "accessibleName": false,
@@ -17476,12 +17390,6 @@
         "grain": "str",
         "attr": "",
         "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/head-to-heads-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
       }
     ]
   },
@@ -17490,12 +17398,6 @@
     "sites": [
       {
         "file": "apps/mobile/components/stats-head-to-heads.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/head-to-heads-view.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -17510,12 +17412,6 @@
         "grain": "str",
         "attr": "",
         "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/head-to-heads-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
       }
     ]
   },
@@ -17524,12 +17420,6 @@
     "sites": [
       {
         "file": "apps/mobile/components/stats-head-to-heads.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/head-to-heads-view.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -17544,12 +17434,6 @@
         "grain": "str",
         "attr": "",
         "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/head-to-heads-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
       }
     ]
   },
@@ -17558,12 +17442,6 @@
     "sites": [
       {
         "file": "apps/mobile/components/stats-head-to-heads.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/head-to-heads-view.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -17578,12 +17456,6 @@
         "grain": "str",
         "attr": "",
         "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/head-to-heads-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
       }
     ]
   },
@@ -17592,12 +17464,6 @@
     "sites": [
       {
         "file": "apps/mobile/components/stats-head-to-heads.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/head-to-heads-view.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -17612,12 +17478,6 @@
         "grain": "str",
         "attr": "",
         "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/head-to-heads-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
       }
     ]
   },
@@ -17626,12 +17486,6 @@
     "sites": [
       {
         "file": "apps/mobile/components/stats-upsets.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/upsets-view.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -17646,12 +17500,6 @@
         "grain": "str",
         "attr": "",
         "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/movers-since.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
       }
     ]
   },
@@ -17663,47 +17511,20 @@
         "grain": "str",
         "attr": "",
         "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/movers-since.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
       }
     ]
   },
   "community.stats.movers.head.climb": {
     "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/upsets-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
+    "sites": []
   },
   "community.stats.movers.head.now": {
     "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/upsets-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
+    "sites": []
   },
   "community.stats.movers.head.then": {
     "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/upsets-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
+    "sites": []
   },
   "community.stats.movers.note": {
     "accessibleName": false,
@@ -17713,25 +17534,12 @@
         "grain": "str",
         "attr": "",
         "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/upsets-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
       }
     ]
   },
   "community.stats.movers.ranks": {
     "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/upsets-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
+    "sites": []
   },
   "community.stats.movers.since.1m": {
     "accessibleName": false,
@@ -17796,12 +17604,6 @@
         "grain": "str",
         "attr": "",
         "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/upsets-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
       }
     ]
   },
@@ -17849,7 +17651,7 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/upsets-view.tsx",
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/biggest-upsets.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -17872,7 +17674,7 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/records-view.tsx",
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/record-holders.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -17889,7 +17691,7 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/records-view.tsx",
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/record-holders.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -17898,178 +17700,47 @@
   },
   "community.stats.records.head.factor": {
     "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/records-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
+    "sites": []
   },
   "community.stats.records.head.figure": {
     "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/records-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
+    "sites": []
   },
   "community.stats.records.head.latest": {
     "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/records-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
+    "sites": []
   },
   "community.stats.records.head.player": {
     "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/head-to-heads-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/records-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/upsets-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
+    "sites": []
   },
   "community.stats.records.head.position": {
     "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/head-to-heads-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/records-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/upsets-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
+    "sites": []
   },
   "community.stats.records.head.reachedAt": {
     "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/records-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
+    "sites": []
   },
   "community.stats.records.head.record": {
     "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/head-to-heads-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/head-to-heads-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/records-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
+    "sites": []
   },
   "community.stats.records.head.run": {
     "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/records-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
+    "sites": []
   },
   "community.stats.records.head.set": {
     "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/records-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
+    "sites": []
   },
   "community.stats.records.head.sets": {
     "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/head-to-heads-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/head-to-heads-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/records-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/records-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
+    "sites": []
   },
   "community.stats.records.head.titles": {
     "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/records-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
+    "sites": []
   },
   "community.stats.records.hiddenPlayer": {
     "accessibleName": false,
@@ -18087,13 +17758,7 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/records-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/upsets-view.tsx",
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/biggest-upsets.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -18154,7 +17819,7 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/upsets-view.tsx",
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/biggest-upsets.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -18237,30 +17902,6 @@
         "grain": "str",
         "attr": "",
         "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/head-to-heads-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/head-to-heads-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/head-to-heads-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/records-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
       }
     ]
   },
@@ -18274,7 +17915,7 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/records-view.tsx",
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/record-holders.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -18297,13 +17938,7 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/records-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/upsets-view.tsx",
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/biggest-upsets.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -18318,12 +17953,6 @@
         "grain": "str",
         "attr": "",
         "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/records-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
       }
     ]
   },
@@ -18335,12 +17964,6 @@
         "grain": "str",
         "attr": "",
         "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/records-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
       }
     ]
   },
@@ -18349,12 +17972,6 @@
     "sites": [
       {
         "file": "apps/mobile/components/stats-records.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/records-view.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -18377,7 +17994,7 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/characters-section.tsx",
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/page.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -18496,7 +18113,7 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/upsets-view.tsx",
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/biggest-upsets.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -18513,7 +18130,7 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/upsets-view.tsx",
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/biggest-upsets.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -18530,7 +18147,7 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/upsets-view.tsx",
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/biggest-upsets.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -18540,6 +18157,12 @@
   "community.stats.view.characters": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/character-tiles.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "packages/domain/src/stats-views.ts",
         "grain": "str",
@@ -18562,6 +18185,12 @@
   "community.stats.view.records": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/record-holders.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "packages/domain/src/stats-views.ts",
         "grain": "str",
@@ -18586,12 +18215,6 @@
     "sites": [
       {
         "file": "apps/mobile/app/c/[slug]/stats.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/stats-hero.tsx",
         "grain": "str",
         "attr": "",
         "element": ""

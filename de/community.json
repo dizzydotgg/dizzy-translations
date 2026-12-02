@@ -231,6 +231,8 @@
   "community.stats.character.usageOverTime": "",
   "community.stats.character.versus": "",
   "community.stats.character.winRate": "",
+  "community.stats.characters.bestPlayer": "",
+  "community.stats.characters.bestRate": "",
   "community.stats.characters.caption": "",
   "community.stats.characters.column.character": "",
   "community.stats.characters.column.entries": "",
