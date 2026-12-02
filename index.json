@@ -5092,14 +5092,7 @@
   },
   "common.home.details": {
     "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/components/me-home.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
+    "sites": []
   },
   "common.home.door.emptyBody": {
     "accessibleName": false,
@@ -5203,6 +5196,12 @@
   "common.home.findEvents": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/web/components/home/recent-events.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/web/components/home/timeline.tsx",
         "grain": "str",
@@ -5326,29 +5325,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/components/home/first-event.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "common.home.first.registerFor": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/components/home/first-event.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "common.home.first.youreIn": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/components/home/first-event.tsx",
+        "file": "apps/web/components/home/event-cards.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -5568,19 +5545,7 @@
         "element": ""
       },
       {
-        "file": "apps/web/components/home/first-event.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
         "file": "apps/web/components/home/timeline.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/components/me-home.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -5609,6 +5574,12 @@
     "sites": [
       {
         "file": "apps/mobile/app/(tabs)/index.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/components/home/recent-events.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -5649,7 +5620,7 @@
         "element": ""
       },
       {
-        "file": "apps/web/components/home/first-event.tsx",
+        "file": "apps/web/components/home/recent-events.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -5670,9 +5641,24 @@
   },
   "common.home.openEvent": {
     "accessibleName": false,
+    "sites": []
+  },
+  "common.home.recent.openBracket": {
+    "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/components/me-home.tsx",
+        "file": "apps/web/components/home/recent-events.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "common.home.recent.title": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/home/recent-events.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -5705,18 +5691,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/components/home/timeline.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "common.home.timeline.entered": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/components/home/first-event.tsx",
+        "file": "apps/web/components/home/recent-events.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -5729,9 +5704,26 @@
       }
     ]
   },
+  "common.home.timeline.entered": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/home/timeline.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "common.home.timeline.entrants": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/web/components/home/recent-events.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/web/components/home/timeline.tsx",
         "grain": "str",
@@ -5789,6 +5781,12 @@
     "sites": [
       {
         "file": "apps/web/app/[lang]/[game]/t/[slug]/player-card.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/components/home/recent-events.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -5855,7 +5853,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/components/home/first-event.tsx",
+        "file": "apps/web/components/home/event-cards.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -5871,6 +5869,12 @@
   "common.home.timeline.setsLabel": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/web/components/home/recent-events.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/web/components/home/timeline.tsx",
         "grain": "str",
@@ -5893,6 +5897,12 @@
   "common.home.timeline.undated": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/web/components/home/recent-events.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/web/components/home/timeline.tsx",
         "grain": "str",
@@ -5917,6 +5927,12 @@
     "sites": [
       {
         "file": "apps/web/app/[lang]/[game]/t/[slug]/player-card.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/components/home/recent-events.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -6021,13 +6037,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/components/me-home.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/components/me-home.tsx",
+        "file": "apps/web/components/home/event-cards.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -25465,6 +25475,12 @@
     "sites": [
       {
         "file": "apps/web/app/[lang]/events/[slug]/audience-zones.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/components/home/event-cards.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
