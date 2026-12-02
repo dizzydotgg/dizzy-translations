@@ -231,6 +231,8 @@
   "community.stats.character.usageOverTime": "Heading of the character overlay's chart of usage by quarter or month.",
   "community.stats.character.versus": "One Character matchup row: the opposing character's name. Keep it short, as on a scoreboard.",
   "community.stats.character.winRate": "Tile label in the character overlay: the share of logged games the character won.",
+  "community.stats.characters.bestPlayer": "Read out by screen readers before the name of the player who does best on a character, on that character's tile. A crown icon stands for it on screen.",
+  "community.stats.characters.bestRate": "After a character's best player on its tile: the share of games they won on it. The tag holds the percentage.",
   "community.stats.characters.caption": "Accessible caption of the Characters view's table.",
   "community.stats.characters.column.character": "Column heading in the Characters view's table.",
   "community.stats.characters.column.entries": "Column heading: how many entries played the character.",
