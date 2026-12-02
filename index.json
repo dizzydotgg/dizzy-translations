@@ -7459,7 +7459,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/mobile/app/(tabs)/index.tsx",
+        "file": "apps/mobile/app/account.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -12496,6 +12496,12 @@
   "common.settings.title": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/mobile/app/account.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/web/components/panels/settings-nav.tsx",
         "grain": "str",
@@ -34155,6 +34161,17 @@
       }
     ]
   },
+  "mobile.account.about": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/mobile/app/account.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "mobile.activeSets.empty": {
     "accessibleName": false,
     "sites": [
@@ -34846,6 +34863,12 @@
         "grain": "str",
         "attr": "",
         "element": ""
+      },
+      {
+        "file": "apps/mobile/app/account.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
       }
     ]
   },
@@ -34853,7 +34876,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/mobile/app/(tabs)/index.tsx",
+        "file": "apps/mobile/app/account.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -34986,6 +35009,12 @@
     "sites": [
       {
         "file": "apps/mobile/app/(tabs)/index.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/mobile/app/account.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -36073,13 +36102,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/mobile/app/(tabs)/index.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/mobile/app/(tabs)/my-run.tsx",
+        "file": "apps/mobile/app/account.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -36090,7 +36113,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/mobile/app/(tabs)/my-run.tsx",
+        "file": "apps/mobile/app/account.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -36112,7 +36135,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/mobile/app/(tabs)/my-run.tsx",
+        "file": "apps/mobile/app/account.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -36129,7 +36152,7 @@
         "element": ""
       },
       {
-        "file": "apps/mobile/app/(tabs)/my-run.tsx",
+        "file": "apps/mobile/app/account.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -36144,6 +36167,12 @@
         "grain": "str",
         "attr": "",
         "element": ""
+      },
+      {
+        "file": "apps/mobile/app/account.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
       }
     ]
   },
@@ -36151,7 +36180,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/mobile/app/(tabs)/my-run.tsx",
+        "file": "apps/mobile/app/account.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -42920,13 +42949,13 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/mobile/app/(tabs)/my-run.tsx",
+        "file": "apps/mobile/app/_layout.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
       },
       {
-        "file": "apps/mobile/app/_layout.tsx",
+        "file": "apps/mobile/app/account.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -45126,6 +45155,18 @@
   "profile.section.account": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/mobile/app/_layout.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/mobile/components/account-button.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/web/app/[lang]/profile/account-hub.tsx",
         "grain": "str",

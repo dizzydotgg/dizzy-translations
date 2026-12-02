@@ -1,4 +1,5 @@
 {
+  "mobile.account.about": "About Dizzy",
   "mobile.activeSets.empty": "Nothing in the queue right now.",
   "mobile.activeSets.error": "Couldn't load the active sets.",
   "mobile.activeSets.nothingOn": "Nothing on yet",
