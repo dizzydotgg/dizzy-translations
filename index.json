@@ -17454,6 +17454,34 @@
       }
     ]
   },
+  "community.stats.matchup.latest": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/matchup-sets.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "community.stats.matchup.title": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/matchup-chart.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/matchup-sets.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "community.stats.matchups.empty": {
     "accessibleName": false,
     "sites": [
@@ -17840,6 +17868,18 @@
         "grain": "str",
         "attr": "",
         "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/matchup-sets.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/matchup-sets.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
       }
     ]
   },
@@ -17993,6 +18033,12 @@
       },
       {
         "file": "apps/mobile/components/stats-records.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/matchup-sets.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
