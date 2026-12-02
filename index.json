@@ -4648,12 +4648,6 @@
         "grain": "str",
         "attr": "",
         "element": ""
-      },
-      {
-        "file": "apps/web/components/follow-toggle.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
       }
     ]
   },
@@ -4662,12 +4656,6 @@
     "sites": [
       {
         "file": "apps/mobile/components/scope-picker.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/components/follow-toggle.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -15056,6 +15044,12 @@
   "community.directory.empty": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/web/app/[lang]/c/community-table.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/web/app/[lang]/c/community-table.tsx",
         "grain": "str",
