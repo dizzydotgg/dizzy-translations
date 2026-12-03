@@ -7321,12 +7321,6 @@
         "element": ""
       },
       {
-        "file": "apps/web/components/community/community-identity.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
         "file": "apps/web/components/navigation.tsx",
         "grain": "str",
         "attr": "",
@@ -7362,12 +7356,6 @@
         "element": ""
       },
       {
-        "file": "apps/web/components/community/community-identity.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
         "file": "apps/web/components/navigation.tsx",
         "grain": "str",
         "attr": "",
@@ -7380,12 +7368,6 @@
     "sites": [
       {
         "file": "apps/web/app/[lang]/not-found.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/components/community/community-identity.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -7408,13 +7390,18 @@
         "element": ""
       },
       {
-        "file": "apps/web/components/community/community-identity.tsx",
+        "file": "apps/web/components/navigation.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
-      },
+      }
+    ]
+  },
+  "common.nav.sections": {
+    "accessibleName": false,
+    "sites": [
       {
-        "file": "apps/web/components/navigation.tsx",
+        "file": "apps/web/components/navigation-sections.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -16852,17 +16839,6 @@
       },
       {
         "file": "apps/web/lib/season-options.ts",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "community.sections.label": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/components/community/community-identity.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
