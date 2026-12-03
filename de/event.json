@@ -559,7 +559,6 @@
   "event.roles.pick.user": "",
   "event.roles.revoke": "",
   "event.roles.revoke.description": "",
-  "event.roles.revoke.self": "",
   "event.roles.revoke.title": "",
   "event.roles.role": "",
   "event.roles.scope.wholeEvent": "",
