@@ -559,7 +559,6 @@
   "event.roles.pick.user": "Error when the add-role form has no person picked.",
   "event.roles.revoke": "Button that takes a role away from someone, and the confirm button of the dialog asking first.",
   "event.roles.revoke.description": "Dialog body under the role-revocation question; {scope} is where the role applied.",
-  "event.roles.revoke.self": "Why a Host cannot take their own Host role away.",
   "event.roles.revoke.title": "Question asked before an event role is revoked; {role} is the role's label, {name} the person.",
   "event.roles.role": "Label of the role picker, and the column heading of the role in the staff and organiser tables.",
   "event.roles.scope.wholeEvent": "In the organiser table's Scope column: the credit covers the whole event, not one bracket.",

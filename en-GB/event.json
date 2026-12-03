@@ -559,7 +559,6 @@
   "event.roles.pick.user": "Pick a user to grant the role to.",
   "event.roles.revoke": "Revoke",
   "event.roles.revoke.description": "Scope: {scope}. They lose what it lets them do straight away. It can be granted again later.",
-  "event.roles.revoke.self": "You cannot revoke your own Host role. Ask another Host to remove you.",
   "event.roles.revoke.title": "Revoke the {role} role from {name}?",
   "event.roles.role": "Role",
   "event.roles.scope.wholeEvent": "Whole event",

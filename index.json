@@ -709,18 +709,6 @@
         "element": ""
       },
       {
-        "file": "apps/web/components/events/event-roles-panel.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/components/events/organiser-table.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
         "file": "apps/web/components/events/passes-panel.tsx",
         "grain": "str",
         "attr": "",
@@ -885,6 +873,12 @@
       },
       {
         "file": "apps/web/components/blob-image-field.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/components/events/organiser-table.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -12412,6 +12406,12 @@
   "common.settings.node.roles": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/settings-panels.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/web/app/[lang]/[game]/t/[slug]/settings-panels.tsx",
         "grain": "str",
@@ -31465,12 +31465,7 @@
         "grain": "str",
         "attr": "",
         "element": ""
-      }
-    ]
-  },
-  "event.roles.revoke.description": {
-    "accessibleName": false,
-    "sites": [
+      },
       {
         "file": "apps/web/components/events/event-roles-panel.tsx",
         "grain": "str",
@@ -31479,7 +31474,7 @@
       }
     ]
   },
-  "event.roles.revoke.self": {
+  "event.roles.revoke.description": {
     "accessibleName": false,
     "sites": [
       {
