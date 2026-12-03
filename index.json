@@ -50487,6 +50487,17 @@
       }
     ]
   },
+  "tournament.game.numbered": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/game-capture-panel.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "tournament.game.remove.confirm": {
     "accessibleName": false,
     "sites": [
@@ -50589,14 +50600,7 @@
   },
   "tournament.game.short": {
     "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/game-capture-panel.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
+    "sites": []
   },
   "tournament.game.stage": {
     "accessibleName": false,
@@ -50698,13 +50702,24 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/game-capture-panel.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/game-append-pair.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
       },
       {
         "file": "apps/web/app/[lang]/playground/playground-tour-steps.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "tournament.game.wonGame": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/game-append-pair.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -60305,6 +60320,12 @@
         "element": ""
       },
       {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/set-self-report.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/app/[lang]/playground/playground-tour-steps.ts",
         "grain": "str",
         "attr": "",
@@ -60334,6 +60355,12 @@
     "sites": [
       {
         "file": "apps/web/app/[lang]/[game]/t/[slug]/set-dialog-rail.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/set-self-report.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -60384,6 +60411,17 @@
     "sites": [
       {
         "file": "apps/web/app/[lang]/[game]/t/[slug]/set-dialog-rail.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "tournament.set.self.reportHint": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/set-self-report.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
