@@ -287,6 +287,7 @@
   "common.filter.dateRange": "Nach Zeitraum filtern",
   "common.filter.sortBy": "Sortieren nach",
   "common.filter.sortDirection.state": "",
+  "common.firstTo": "",
   "common.follow.failed": "Etwas ist schiefgelaufen.",
   "common.follow.follow": "Folgen",
   "common.follow.followNamed": "{label} folgen",

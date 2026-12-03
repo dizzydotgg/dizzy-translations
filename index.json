@@ -1819,67 +1819,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/mobile/app/(tabs)/my-run.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/bracket-section.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/set-detail-dialog.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/stage-dialog.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/stage-dialog.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/stage-dialog.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/stage-format-fields.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/stage-reads.ts",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/stage-reads.ts",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/stage-start.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/events/[slug]/your-run-rail.tsx",
+        "file": "packages/domain/src/set-length.ts",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -4611,6 +4551,17 @@
     "sites": [
       {
         "file": "apps/web/components/filter-bar.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "common.firstTo": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "packages/domain/src/set-length.ts",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -42068,6 +42019,29 @@
       }
     ]
   },
+  "profile.display.setLength": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/mobile/app/display-settings.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/mobile/app/display-settings.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/profile/display-settings-section.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "profile.display.zone": {
     "accessibleName": false,
     "sites": [
@@ -51978,7 +51952,18 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "packages/domain/src/ladder-dock.ts",
+        "file": "packages/domain/src/set-length.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "tournament.ladder.dock.playing.lineFirstTo": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "packages/domain/src/set-length.ts",
         "grain": "str",
         "attr": "",
         "element": ""

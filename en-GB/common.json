@@ -287,6 +287,7 @@
   "common.filter.dateRange": "Filter by date range",
   "common.filter.sortBy": "Sort by",
   "common.filter.sortDirection.state": "{dir, select, asc {Sorted ascending. Switch to descending} other {Sorted descending. Switch to ascending}}",
+  "common.firstTo": "First to {n}",
   "common.follow.failed": "Something went wrong.",
   "common.follow.follow": "Follow",
   "common.follow.followNamed": "Follow {label}",

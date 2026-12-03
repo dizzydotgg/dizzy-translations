@@ -49,6 +49,7 @@
   "profile.display.sample.now": "Eyebrow over a preview of the current time in the chosen format.",
   "profile.display.sample.recent": "Preview line: a relative time, such as 3 minutes ago.",
   "profile.display.sample.table": "Preview line: a numeric date as a table writes it.",
+  "profile.display.setLength": "Label of the display setting that chooses how a set's length is worded across the site: \"Best of 5\", or \"First to 3\" for the same set.",
   "profile.display.zone": "Setting label.",
   "profile.display.zone.autoDetected": "Timezone menu choice: follow the device; {zone} is the zone detected.",
   "profile.display.zone.autoNamed": "The timezone button when following the device; {zone} is the zone detected.",
