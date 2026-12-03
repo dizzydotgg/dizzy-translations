@@ -26967,7 +26967,7 @@
       }
     ]
   },
-  "event.details.registration.closes": {
+  "event.details.registration.closesEarly": {
     "accessibleName": false,
     "sites": [
       {
@@ -31045,6 +31045,12 @@
     "accessibleName": false,
     "sites": [
       {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/start-check-in.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/app/[lang]/events/[slug]/host-tournament-controls.tsx",
         "grain": "str",
         "attr": "",
@@ -31055,6 +31061,12 @@
   "event.registration.open": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/start-check-in.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/web/app/[lang]/events/[slug]/host-tournament-controls.tsx",
         "grain": "str",
@@ -31898,17 +31910,6 @@
       }
     ]
   },
-  "event.settings.health.setWindow": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/events/[slug]/event-settings-panels.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
   "event.settings.node.discountCodes": {
     "accessibleName": false,
     "sites": [
@@ -32304,7 +32305,7 @@
       }
     ]
   },
-  "event.setup.registration.none": {
+  "event.setup.registration.open": {
     "accessibleName": false,
     "sites": [
       {
@@ -32316,17 +32317,6 @@
     ]
   },
   "event.setup.registration.opens": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/events/[slug]/event-setup-band.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "event.setup.registration.set": {
     "accessibleName": false,
     "sites": [
       {
@@ -32404,17 +32394,6 @@
     ]
   },
   "event.setupHealth.registrationClosed": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "packages/api/src/event-setup-health.ts",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "event.setupHealth.registrationUnconfigured": {
     "accessibleName": false,
     "sites": [
       {
@@ -62886,6 +62865,17 @@
       },
       {
         "file": "apps/web/app/[lang]/[game]/t/[slug]/start-stage-controls.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "tournament.stage.start.signups": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/start-check-in.tsx",
         "grain": "str",
         "attr": "",
         "element": ""

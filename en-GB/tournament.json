@@ -1309,6 +1309,7 @@
   "tournament.stage.start.go": "{kind, select, pools {Start pools} swiss {Start Swiss} ladder {Open the ladder} other {Start bracket}}",
   "tournament.stage.start.notReady": "Not ready to start",
   "tournament.stage.start.ready": "Ready to start",
+  "tournament.stage.start.signups": "Signups",
   "tournament.stage.starts": "Starts",
   "tournament.stage.status.active": "Active",
   "tournament.stage.status.finished": "Finished",
