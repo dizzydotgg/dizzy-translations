@@ -446,6 +446,7 @@
   "common.nav.section.stats": "Navbar link to a community's stats: its records, characters, head-to-heads and upsets.",
   "common.nav.section.tournaments": "Navbar link to the archive of tournaments.",
   "common.nav.section.upcoming": "Navbar link to upcoming events.",
+  "common.nav.sections": "Screen-reader name of the bar at the foot of a phone's screen holding the site's sections: Rankings, Upcoming, Tournaments, Stats.",
   "common.nav.signIn": "Navbar button to sign in; also the sign-in page's title.",
   "common.nav.signOut": "Item in the account menu.",
   "common.nav.siteLabel": "Name of the site header's navigation, read by screen readers to tell it from a page's own navigation. One word.",
