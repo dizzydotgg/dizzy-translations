@@ -59615,6 +59615,28 @@
       }
     ]
   },
+  "tournament.seeding.swapHint": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/seeding-workspace.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "tournament.seeding.swapped": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/seeding-workspace.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "tournament.seeding.tapToSwap": {
     "accessibleName": false,
     "sites": [

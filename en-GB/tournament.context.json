@@ -990,6 +990,8 @@
   "tournament.seeding.stage1Results": "Accessible name of the results column of the seeding panel.",
   "tournament.seeding.stageResults": "Heading of the results column; {stage} is the source stage's name.",
   "tournament.seeding.strongest": "Marker on the top tier of the seeding board.",
+  "tournament.seeding.swapHint": "One line above the seeding tiers, telling a host that tapping one player and then another makes them change places.",
+  "tournament.seeding.swapped": "Screen-reader status after two players change places on the seeding board; {a} and {b} are the players.",
   "tournament.seeding.tapToSwap": "Hint after tapping a seat: <b>{name}</b> is the entrant picked, and {losersOnly} is yes when they can only swap within the losers side.",
   "tournament.seeding.tier": "Label of a tier lane on the seeding board.",
   "tournament.seeding.tier.addAt": "Accessible name of the control that inserts a tier at position {n}.",
