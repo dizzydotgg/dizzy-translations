@@ -436,6 +436,7 @@
   "tournament.ladder.dock.place": "{place, selectordinal, one {#st} two {#nd} few {#rd} other {#th}}",
   "tournament.ladder.dock.playing.line": "vs {opponent}",
   "tournament.ladder.dock.playing.lineBestOf": "vs {opponent}, best of {n}",
+  "tournament.ladder.dock.playing.lineFirstTo": "vs {opponent}, first to {n}",
   "tournament.ladder.dock.playing.lineSetup": "vs {opponent} on {setup}",
   "tournament.ladder.dock.playing.lineTimed": "{opponent} started a no-show timer: {time}. Report your set to stop it",
   "tournament.ladder.dock.playing.status": "Playing now",

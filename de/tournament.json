@@ -436,6 +436,7 @@
   "tournament.ladder.dock.place": "",
   "tournament.ladder.dock.playing.line": "",
   "tournament.ladder.dock.playing.lineBestOf": "",
+  "tournament.ladder.dock.playing.lineFirstTo": "",
   "tournament.ladder.dock.playing.lineSetup": "",
   "tournament.ladder.dock.playing.lineTimed": "",
   "tournament.ladder.dock.playing.status": "",

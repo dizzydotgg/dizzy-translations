@@ -49,6 +49,7 @@
   "profile.display.sample.now": "Right now",
   "profile.display.sample.recent": "Recent activity",
   "profile.display.sample.table": "In a table",
+  "profile.display.setLength": "Set length",
   "profile.display.zone": "Timezone",
   "profile.display.zone.autoDetected": "Auto: detected {zone}",
   "profile.display.zone.autoNamed": "Auto: {zone}",

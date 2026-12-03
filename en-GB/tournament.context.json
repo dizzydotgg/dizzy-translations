@@ -393,6 +393,7 @@
   "tournament.ladder.dock.place": "A player's place in the ladder standing as a short figure, e.g. \"3rd\".",
   "tournament.ladder.dock.playing.line": "Who they are playing.",
   "tournament.ladder.dock.playing.lineBestOf": "Who they are playing, and how many games the set is: best of 3, best of 5.",
+  "tournament.ladder.dock.playing.lineFirstTo": "Who a ladder player is playing and how long the set is, counted by the games that win it: {n} is 1 to 5. The twin of the \"best of {n}\" line, for a reader who chose that wording.",
   "tournament.ladder.dock.playing.lineSetup": "Who they are playing, and on which setup (a named console and screen, e.g. \"Setup 2\").",
   "tournament.ladder.dock.playing.lineTimed": "Shown to a player when their opponent started the no-show timer against them; {time} is how long is left, as minutes and seconds.",
   "tournament.ladder.dock.playing.status": "The player is in a set right now.",

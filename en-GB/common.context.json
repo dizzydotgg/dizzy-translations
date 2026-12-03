@@ -260,6 +260,7 @@
   "common.feedback.titlePlaceholder": "Placeholder in the feedback title field.",
   "common.feedback.type": "Label of the dropdown that picks whether the feedback is a bug report or a feature idea.",
   "common.filter.sortDirection.state": "Name of the small button beside a table's Sort dropdown on a phone, read by screen readers. It says which way the table is sorted now, then what pressing the button does.",
+  "common.firstTo": "A set's length counted by the games that win it, for a reader who chose that wording over \"Best of {n}\": {n} is 1, 2, 3, 4 or 5. First to 3 is the same set as best of 5.",
   "common.follow.failed": "Error under the Follow button when following or unfollowing fails without a reason.",
   "common.follow.follow": "Button to follow a community or game.",
   "common.follow.followNamed": "Accessible name of the Follow button; {label} names what is followed, a community or a game.",
