@@ -1245,7 +1245,6 @@
   "tournament.stage.start.checkIn.hour": "Check-in choice in the Start panel: it opens one hour before the start.",
   "tournament.stage.start.checkIn.off": "Check-in choice in the Start panel: no check-in.",
   "tournament.stage.start.checkIn.on": "Check-in choice in the Start panel: on, at a time the organiser set.",
-  "tournament.stage.start.checklist": "Heading in the Start panel over what an organiser settles before a bracket starts.",
   "tournament.stage.start.confirm": "Button confirming the start.",
   "tournament.stage.start.go": "The start band's main button. kind is the stage's format: pools (round robin), swiss, ladder, or a bracket (other). Pressing it asks for a confirmation before anything starts.",
   "tournament.stage.start.notReady": "Label of the start band when something blocks the start.",
