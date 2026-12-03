@@ -26129,12 +26129,6 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/who-reports.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
         "file": "apps/web/components/events/reporter-field.tsx",
         "grain": "str",
         "attr": "",
@@ -26145,12 +26139,6 @@
   "event.create.reporter.organisers": {
     "accessibleName": false,
     "sites": [
-      {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/who-reports.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
       {
         "file": "apps/web/components/events/reporter-field.tsx",
         "grain": "str",
@@ -26173,12 +26161,6 @@
   "event.create.reporter.players": {
     "accessibleName": false,
     "sites": [
-      {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/who-reports.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
       {
         "file": "apps/web/components/events/reporter-field.tsx",
         "grain": "str",
@@ -49785,7 +49767,7 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/who-reports.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/start-check-in.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -59125,7 +59107,7 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/who-reports.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/start-check-in.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -62828,7 +62810,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/who-reports.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/start-check-in.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -62839,7 +62821,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/who-reports.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/start-check-in.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -62850,18 +62832,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/who-reports.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "tournament.stage.start.checklist": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/who-reports.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/start-check-in.tsx",
         "grain": "str",
         "attr": "",
         "element": ""

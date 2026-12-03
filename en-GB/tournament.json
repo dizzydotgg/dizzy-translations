@@ -1304,7 +1304,6 @@
   "tournament.stage.start.checkIn.hour": "Opens 1 hour before",
   "tournament.stage.start.checkIn.off": "Off",
   "tournament.stage.start.checkIn.on": "On",
-  "tournament.stage.start.checklist": "Before you start",
   "tournament.stage.start.confirm": "Yes, start",
   "tournament.stage.start.go": "{kind, select, pools {Start pools} swiss {Start Swiss} ladder {Open the ladder} other {Start bracket}}",
   "tournament.stage.start.notReady": "Not ready to start",
