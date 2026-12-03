@@ -33008,12 +33008,24 @@
         "grain": "str",
         "attr": "",
         "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/tournament-toggle-grid.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
       }
     ]
   },
   "event.tournaments.column.registration": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/tournament-toggle-grid.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/web/app/[lang]/events/[slug]/tournament-toggle-grid.tsx",
         "grain": "str",
