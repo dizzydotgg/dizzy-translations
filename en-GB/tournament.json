@@ -1049,6 +1049,8 @@
   "tournament.seeding.stage1Results": "Stage 1 results",
   "tournament.seeding.stageResults": "{stage} results",
   "tournament.seeding.strongest": "strongest",
+  "tournament.seeding.swapHint": "Tap two players to swap them.",
+  "tournament.seeding.swapped": "{a} and {b} swapped seeds.",
   "tournament.seeding.tapToSwap": "Now tap the seat to swap <b>{name}</b> with{losersOnly, select, yes { (losers-side seats only)} other {}}.",
   "tournament.seeding.tier": "Tier",
   "tournament.seeding.tier.addAt": "Add a tier at position {n}",
