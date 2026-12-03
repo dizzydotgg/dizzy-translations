@@ -1250,6 +1250,7 @@
   "tournament.stage.start.go": "The start band's main button. kind is the stage's format: pools (round robin), swiss, ladder, or a bracket (other). Pressing it asks for a confirmation before anything starts.",
   "tournament.stage.start.notReady": "Label of the start band when something blocks the start.",
   "tournament.stage.start.ready": "Label of the start band when the stage can start.",
+  "tournament.stage.start.signups": "Label of a dropdown in the Start panel, beside the check-in one. Its two options are Open and Closed: whether players can still sign up for the tournament.",
   "tournament.stage.starts": "Field label: when a stage starts.",
   "tournament.stage.status.active": "A stage's state: running now.",
   "tournament.stage.status.finished": "A stage's state: over.",
