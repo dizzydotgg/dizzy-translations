@@ -486,7 +486,7 @@
   "tournament.masthead.organisedBy": "organised by",
   "tournament.masthead.played": "<b>{played}</b> played of {total} registered",
   "tournament.masthead.prize": "<b>{prize}</b> prize",
-  "tournament.masthead.sets": "<b>{n}</b> sets",
+  "tournament.masthead.sets": "{n, plural, one {<b>{n, number}</b> set} other {<b>{n, number}</b> sets}}",
   "tournament.masthead.unranked": "Unranked",
   "tournament.matchup.h2h": "Head to head",
   "tournament.matchup.record": "{a} {aWins, number}, {b} {bWins, number}",
