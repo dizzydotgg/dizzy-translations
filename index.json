@@ -5539,6 +5539,18 @@
         "element": ""
       },
       {
+        "file": "apps/web/components/community/community-rail.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/components/community/event-horizon-list.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/components/home/timeline.tsx",
         "grain": "str",
         "attr": "",
