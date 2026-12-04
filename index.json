@@ -17281,7 +17281,73 @@
     "accessibleName": false,
     "sites": []
   },
+  "community.stats.characters.chartAgainst": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/matchup-chart.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "community.stats.characters.chartAll": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/matchup-chart.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "community.stats.characters.chartLosesMore": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/matchup-chart.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "community.stats.characters.chartNone": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/matchup-chart.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "community.stats.characters.chartNote": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/matchup-chart.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "community.stats.characters.chartThin": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/matchup-chart.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "community.stats.characters.chartWinsMore": {
     "accessibleName": false,
     "sites": [
       {
