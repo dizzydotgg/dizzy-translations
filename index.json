@@ -185,6 +185,12 @@
         "element": ""
       },
       {
+        "file": "apps/web/app/[lang]/events/[slug]/event-listed-control.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/app/[lang]/events/[slug]/event-visibility-control.tsx",
         "grain": "str",
         "attr": "",
@@ -26164,6 +26170,50 @@
       }
     ]
   },
+  "event.create.from.blank": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/new/create-event-form.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.create.from.copy": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/new/create-event-form.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.create.from.label": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/new/create-event-form.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.create.from.submit": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/new/copy-event-form.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "event.create.game.placeholder": {
     "accessibleName": false,
     "sites": [
@@ -26376,6 +26426,12 @@
   "event.create.starts": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/new/copy-event-form.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/web/app/[lang]/events/new/create-event-wizard.tsx",
         "grain": "str",
@@ -26998,6 +27054,17 @@
       }
     ]
   },
+  "event.details.description.placeholder": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/event-details-form.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "event.details.endDate": {
     "accessibleName": false,
     "sites": [
@@ -27087,6 +27154,12 @@
         "element": ""
       },
       {
+        "file": "apps/web/app/[lang]/events/new/copy-event-form.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/app/[lang]/events/new/create-event-wizard.tsx",
         "grain": "str",
         "attr": "",
@@ -27104,6 +27177,12 @@
         "element": ""
       },
       {
+        "file": "apps/web/app/[lang]/events/new/copy-event-form.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/app/[lang]/events/new/create-event-wizard.tsx",
         "grain": "str",
         "attr": "",
@@ -27114,6 +27193,12 @@
   "event.details.publicUrl": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/event-details-fields.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/web/app/[lang]/events/[slug]/event-details-fields.tsx",
         "grain": "str",
@@ -27205,6 +27290,12 @@
     "sites": [
       {
         "file": "apps/web/app/[lang]/events/[slug]/event-details-model.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/events/new/copy-event-form.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -28048,7 +28139,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/events/[slug]/duplicate-event-form.tsx",
+        "file": "apps/web/app/[lang]/events/new/copy-event-form.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -28059,51 +28150,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/events/[slug]/duplicate-event-form.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "event.duplicate.name": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/events/[slug]/duplicate-event-form.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "event.duplicate.startDate": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/events/[slug]/duplicate-event-form.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "event.duplicate.submit": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/events/[slug]/duplicate-event-form.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "event.duplicate.submitting": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/events/[slug]/duplicate-event-form.tsx",
+        "file": "apps/web/app/[lang]/events/new/copy-event-form.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -28257,7 +28304,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/events/[slug]/event-details-fields.tsx",
+        "file": "apps/web/app/[lang]/events/[slug]/event-images-fields.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -28268,13 +28315,13 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/events/[slug]/event-details-fields.tsx",
+        "file": "apps/web/app/[lang]/events/[slug]/event-images-fields.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/events/[slug]/event-details-fields.tsx",
+        "file": "apps/web/app/[lang]/events/[slug]/event-images-fields.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -28285,7 +28332,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/events/[slug]/event-details-fields.tsx",
+        "file": "apps/web/app/[lang]/events/[slug]/event-images-fields.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -32088,7 +32135,7 @@
       }
     ]
   },
-  "event.settings.node.duplicate": {
+  "event.settings.node.images": {
     "accessibleName": false,
     "sites": [
       {
@@ -33350,6 +33397,34 @@
         "grain": "str",
         "attr": "",
         "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/event-listed-control.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.visibility.unlist.body": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/event-listed-control.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.visibility.unlist.title": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/event-listed-control.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
       }
     ]
   },
@@ -33367,6 +33442,12 @@
   "event.visibility.unlisted.until": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/event-listed-control.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/web/app/[lang]/events/[slug]/event-listed-control.tsx",
         "grain": "str",
