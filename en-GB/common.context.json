@@ -274,6 +274,7 @@
   "common.follow.following": "The Follow button's label once the viewer follows the thing; pressing it unfollows.",
   "common.follow.followingNamed": "Accessible name of the Follow button once followed; {label} names the community or game.",
   "common.footer.cookiePreferences": "Footer link that reopens the cookie consent choices.",
+  "common.footer.credits": "Footer link to the credits page, which thanks the people whose artwork Dizzy uses and lists its fonts with their licences.",
   "common.footer.helpTranslate": "Footer link to the public translations repository, the door a volunteer is sent through. Dizzy is the product name and is not translated.",
   "common.footer.privacy": "Footer link to the privacy notice.",
   "common.footer.terms": "Footer link to the Terms of Service page.",

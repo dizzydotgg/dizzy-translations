@@ -4741,6 +4741,17 @@
       }
     ]
   },
+  "common.footer.credits": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/footer.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "common.footer.helpTranslate": {
     "accessibleName": false,
     "sites": [
