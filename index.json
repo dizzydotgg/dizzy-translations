@@ -25333,13 +25333,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/mobile/components/tournament-card.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/components/tournament-card.tsx",
+        "file": "packages/domain/src/tournament-card.ts",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -25433,13 +25427,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/mobile/components/tournament-card.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/components/tournament-card.tsx",
+        "file": "packages/domain/src/tournament-card.ts",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -25450,13 +25438,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/mobile/components/tournament-card.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/components/tournament-card.tsx",
+        "file": "packages/domain/src/tournament-card.ts",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -25478,13 +25460,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/mobile/components/tournament-card.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/components/tournament-card.tsx",
+        "file": "packages/domain/src/tournament-card.ts",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -25495,13 +25471,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/mobile/components/tournament-card.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/components/tournament-card.tsx",
+        "file": "packages/domain/src/tournament-card.ts",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -25512,13 +25482,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/mobile/components/tournament-card.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/components/tournament-card.tsx",
+        "file": "packages/domain/src/tournament-card.ts",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -31928,6 +31892,12 @@
         "element": ""
       },
       {
+        "file": "apps/mobile/lib/format.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/app/[lang]/events/[slug]/event-schedule.tsx",
         "grain": "str",
         "attr": "",
@@ -34183,6 +34153,12 @@
         "element": ""
       },
       {
+        "file": "apps/web/components/community/event-horizon-list.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/components/community/tournament-cards.tsx",
         "grain": "str",
         "attr": "",
@@ -34976,14 +34952,7 @@
   },
   "mobile.format.dateTbc": {
     "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/mobile/lib/format.ts",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
+    "sites": []
   },
   "mobile.format.listAnd": {
     "accessibleName": false,
