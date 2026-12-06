@@ -29742,7 +29742,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/mobile/lib/format.ts",
+        "file": "apps/mobile/lib/price.ts",
         "grain": "str",
         "attr": "",
         "element": ""
