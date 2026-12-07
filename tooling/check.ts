@@ -30,6 +30,7 @@ import {
   EM_DASH,
   IDENTIFIER_CHUNK,
   LESS_LABEL_TEXT,
+  PROMO_VOCABULARY,
   SCENE_WORD,
 } from "./copy-bans.ts";
 import {
@@ -62,6 +63,12 @@ export const PROSE_BANS: ProseBan[] = [
     label: '"scene"',
     scope: "english",
     test: (text) => SCENE_WORD.test(text) && !IDENTIFIER_CHUNK.test(text),
+  },
+  {
+    label:
+      "a promotional word (docs/agents/ui-copy.md, Other tells to avoid). Say what the thing does",
+    scope: "english",
+    test: (text) => PROMO_VOCABULARY.test(text),
   },
 ];
 
