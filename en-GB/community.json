@@ -170,6 +170,7 @@
   "community.powerRanking.mark.mention": "Honourable mention from {community}, {season}",
   "community.powerRanking.mark.ranked": "Ranked {rank} by {community}, {season}",
   "community.powerRanking.mentionsHeading": "Honourable mentions",
+  "community.powerRanking.otherSeasons": "Rankings from other seasons",
   "community.powerRanking.panellists.body": "Credited by the community with making this list.",
   "community.powerRanking.panellists.heading": "Panellists",
   "community.powerRanking.pictureBy": "Picture by {names}",

@@ -14120,6 +14120,12 @@
         "element": ""
       },
       {
+        "file": "apps/web/components/overlay/prematch-card.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/components/overlay/upcoming-card.tsx",
         "grain": "str",
         "attr": "",
@@ -16493,6 +16499,17 @@
     ]
   },
   "community.powerRanking.mentionsHeading": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/community/power-ranking-reading.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "community.powerRanking.otherSeasons": {
     "accessibleName": false,
     "sites": [
       {
@@ -28618,6 +28635,12 @@
     "accessibleName": false,
     "sites": [
       {
+        "file": "apps/web/components/overlay/prematch-card.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/components/overlay/upcoming-card.tsx",
         "grain": "str",
         "attr": "",
@@ -28628,6 +28651,12 @@
   "event.overlay.headToHead": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/web/components/overlay/prematch-card.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/web/components/overlay/upcoming-card.tsx",
         "grain": "str",
@@ -28674,6 +28703,50 @@
     "sites": [
       {
         "file": "apps/web/app/[lang]/(overlay)/overlay/stream/[handle]/overview/overview-client.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.overlay.prematch.atEvent": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/overlay/prematch-card.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.overlay.prematch.form": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/overlay/prematch-card.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.overlay.prematch.loss": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/overlay/prematch-card.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.overlay.prematch.win": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/overlay/prematch-card.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -32825,6 +32898,17 @@
       }
     ]
   },
+  "event.streamOverlays.about.prematch": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/stream-overlay-urls.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "event.streamOverlays.about.rank": {
     "accessibleName": false,
     "sites": [
@@ -32917,6 +33001,17 @@
         "attr": "",
         "element": ""
       },
+      {
+        "file": "apps/web/components/stream-overlay-urls.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.streamOverlays.view.prematch": {
+    "accessibleName": false,
+    "sites": [
       {
         "file": "apps/web/components/stream-overlay-urls.tsx",
         "grain": "str",
