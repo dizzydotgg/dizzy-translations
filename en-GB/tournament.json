@@ -300,7 +300,6 @@
   "tournament.entrant.team": "Team",
   "tournament.error.allEvents": "All {game} events",
   "tournament.error.body": "Something went wrong reading this tournament. The results themselves are fine: this is the page failing to draw them, not the record.",
-  "tournament.error.eyebrow": "Tournament",
   "tournament.error.retry": "Try again in a moment. If it keeps happening, tell us which tournament and quote the reference below.",
   "tournament.error.title": "This tournament didn’t load",
   "tournament.format.doubleElimination": "Double elimination",

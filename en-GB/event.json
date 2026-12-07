@@ -293,7 +293,6 @@
   "event.entry.closed": "Entry closed",
   "event.entry.full": "Full",
   "event.error.body": "Something went wrong reading this event. Nothing about it has changed: registrations, entries and results are all still there.",
-  "event.error.eyebrow": "Event",
   "event.error.home": "Go home",
   "event.error.retry": "Try again in a moment. If it keeps happening, tell us which event and quote the reference below.",
   "event.error.title": "This event didn’t load",

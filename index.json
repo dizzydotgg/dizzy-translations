@@ -4302,7 +4302,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/components/error-panel.tsx",
+        "file": "apps/web/app/global-error.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -15430,17 +15430,6 @@
       }
     ]
   },
-  "community.error.eyebrow": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/error.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
   "community.error.home": {
     "accessibleName": false,
     "sites": [
@@ -26038,12 +26027,6 @@
         "grain": "str",
         "attr": "",
         "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/events/[slug]/registration-status-panels.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
       }
     ]
   },
@@ -28251,17 +28234,6 @@
     ]
   },
   "event.error.body": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/events/[slug]/error.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "event.error.eyebrow": {
     "accessibleName": false,
     "sites": [
       {
@@ -50843,17 +50815,6 @@
     ]
   },
   "tournament.error.body": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/error.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "tournament.error.eyebrow": {
     "accessibleName": false,
     "sites": [
       {

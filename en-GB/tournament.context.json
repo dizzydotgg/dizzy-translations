@@ -257,7 +257,6 @@
   "tournament.entrant.seedNumber": "A player's seed. `{seed}` is a number.",
   "tournament.error.allEvents": "Link from the error page to a game's tournaments. `{game}` is the game's short address name.",
   "tournament.error.body": "On the page shown when a tournament fails to load: the results themselves are safe.",
-  "tournament.error.eyebrow": "Small label over the error heading: the kind of page that failed.",
   "tournament.error.retry": "On the error page: try again, and quote the reference shown under it if it keeps failing.",
   "tournament.error.title": "Heading of the page shown when a tournament fails to load.",
   "tournament.format.doubleElimination": "A stage format: a bracket where a player is out after two losses.",

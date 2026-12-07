@@ -293,7 +293,6 @@
   "event.entry.closed": "In place of an enter button: the bracket takes no more entries.",
   "event.entry.full": "In place of an enter button: the bracket has no places left.",
   "event.error.body": "On the page shown when an event fails to load: nothing was lost.",
-  "event.error.eyebrow": "Small label over the error heading: the kind of page that failed.",
   "event.error.home": "Link to the home page from the error page.",
   "event.error.retry": "On the error page: try again, and quote the reference shown under it if it keeps failing.",
   "event.error.title": "Heading of the page shown when an event fails to load.",
