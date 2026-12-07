@@ -149,6 +149,12 @@
         "element": ""
       },
       {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-ranked-control.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/app/[lang]/[game]/t/[slug]/vod-lines.tsx",
         "grain": "str",
         "attr": "",
@@ -53258,6 +53264,12 @@
         "element": ""
       },
       {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/settings-panels.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-masthead.tsx",
         "grain": "str",
         "attr": "",
@@ -56468,18 +56480,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-settings-sections.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "tournament.ranked.off": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-settings-sections.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-ranked-control.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -56490,11 +56491,33 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-settings-sections.tsx",
+        "file": "apps/web/app/[lang]/events/[slug]/add-tournament-dialog.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
       },
+      {
+        "file": "apps/web/app/[lang]/events/new/create-event-fields.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "tournament.ranked.rank.action": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-ranked-control.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "tournament.ranked.title": {
+    "accessibleName": false,
+    "sites": [
       {
         "file": "apps/web/app/[lang]/events/[slug]/add-tournament-dialog.tsx",
         "grain": "str",
@@ -56509,23 +56532,39 @@
       }
     ]
   },
-  "tournament.ranked.title": {
+  "tournament.ranked.unrank.action": {
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-settings-sections.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-ranked-control.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/events/[slug]/add-tournament-dialog.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-ranked-control.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
-      },
+      }
+    ]
+  },
+  "tournament.ranked.unrank.body": {
+    "accessibleName": false,
+    "sites": [
       {
-        "file": "apps/web/app/[lang]/events/new/create-event-fields.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-ranked-control.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "tournament.ranked.unrank.title": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-ranked-control.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
