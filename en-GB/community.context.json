@@ -76,7 +76,6 @@
   "community.directory.worldwide": "Chip on a directory row for a community that plays anywhere, not only online.",
   "community.directory.worldwideHeading": "Heading over the communities that play online or have no one place.",
   "community.error.body": "Error page when a community fails to load.",
-  "community.error.eyebrow": "Eyebrow of a community's error page.",
   "community.error.home": "Link from a community's error page to the home page.",
   "community.error.retry": "Error page advice; the reference is an error code shown under it.",
   "community.error.title": "Title of a community's error page.",

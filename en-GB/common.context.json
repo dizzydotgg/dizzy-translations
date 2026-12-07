@@ -240,7 +240,7 @@
   "common.embed.upcoming.title": "Title of a community's list of upcoming events when another website shows it in a frame; {community} is the community.",
   "common.embed.upcoming.whole": "Link under a community's upcoming events, shown inside another website's frame; it opens the community's page on Dizzy.",
   "common.error.body": "First paragraph of the error page.",
-  "common.error.eyebrow": "Small label above an error page's heading.",
+  "common.error.eyebrow": "Small label above the heading of the page shown when the whole site fails to load.",
   "common.error.global.body": "Error page shown when the whole site frame failed to load, so no menus are drawn.",
   "common.error.global.metaTitle": "Browser tab title of that error page.",
   "common.error.global.title": "Heading of the error page shown when the whole site frame failed to load.",
