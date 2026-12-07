@@ -3168,12 +3168,6 @@
         "element": ""
       },
       {
-        "file": "apps/mobile/app/events/[slug]/index.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
         "file": "apps/mobile/components/community-lists.tsx",
         "grain": "str",
         "attr": "",
@@ -25376,6 +25370,12 @@
   "event.bracket.entered": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/mobile/app/events/[slug]/index.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/mobile/components/home/event-cards.tsx",
         "grain": "str",
@@ -53088,6 +53088,12 @@
         "grain": "str",
         "attr": "",
         "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/audience-zones.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
       }
     ]
   },
@@ -53841,14 +53847,7 @@
   },
   "tournament.participation.status.entered": {
     "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/mobile/app/events/[slug]/index.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
+    "sites": []
   },
   "tournament.participation.status.in": {
     "accessibleName": false,
