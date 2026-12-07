@@ -25275,6 +25275,17 @@
       }
     ]
   },
+  "event.banner.inherited": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/event-images-fields.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "event.banner.recrop": {
     "accessibleName": false,
     "sites": [
@@ -28338,6 +28349,17 @@
     ]
   },
   "event.icon.hint": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/event-images-fields.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.icon.inherited": {
     "accessibleName": false,
     "sites": [
       {
