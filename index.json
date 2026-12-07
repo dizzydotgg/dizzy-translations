@@ -26349,6 +26349,17 @@
       }
     ]
   },
+  "event.create.scope.labelWithSeries": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/new/create-event-wizard.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "event.create.scope.nested": {
     "accessibleName": false,
     "sites": [
@@ -27227,6 +27238,34 @@
       },
       {
         "file": "apps/web/app/[lang]/events/new/create-event-fields.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.details.series": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/event-details-fields.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/components/series-picker.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.details.series.help": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/event-details-fields.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -32480,28 +32519,6 @@
     ]
   },
   "event.setup.brackets.none": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/events/[slug]/event-setup-band.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "event.setup.practise": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/events/[slug]/event-setup-band.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "event.setup.progress": {
     "accessibleName": false,
     "sites": [
       {
@@ -62005,23 +62022,6 @@
       }
     ]
   },
-  "tournament.settings.series": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-settings-sections.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/components/series-picker.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
   "tournament.settings.series.back": {
     "accessibleName": false,
     "sites": [
@@ -62049,17 +62049,6 @@
     "sites": [
       {
         "file": "apps/web/components/series-picker.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "tournament.settings.series.help": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-settings-sections.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
