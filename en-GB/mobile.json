@@ -73,6 +73,7 @@
   "mobile.home.explore.tournaments": "{n, plural, one {# tournament} other {# tournaments}}",
   "mobile.home.explore.truncated": "Showing the soonest events. Search to narrow it down.",
   "mobile.home.form": "in recent sets",
+  "mobile.home.liveNow.truncated": "More events are happening. Find them in Explore.",
   "mobile.home.next.empty": "Nothing on your calendar yet.",
   "mobile.home.played": "played {n, number}×",
   "mobile.home.recentSet.a11y": "{won, select, yes {Won} other {Lost}} {mine} to {theirs} against {opponent}",

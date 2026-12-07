@@ -5652,6 +5652,51 @@
       }
     ]
   },
+  "common.home.liveNow.all": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/home/live-now.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "common.home.liveNow.playing": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/mobile/components/home/live-now.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/components/home/live-now.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "common.home.liveNow.title": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/mobile/components/home/live-now.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/components/home/live-now.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "common.home.next.subtitleOpen": {
     "accessibleName": false,
     "sites": [
@@ -35241,6 +35286,17 @@
   "mobile.home.form": {
     "accessibleName": false,
     "sites": []
+  },
+  "mobile.home.liveNow.truncated": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/mobile/components/home/live-now.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
   },
   "mobile.home.next.empty": {
     "accessibleName": false,
