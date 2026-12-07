@@ -33013,6 +33013,12 @@
     "accessibleName": false,
     "sites": [
       {
+        "file": "apps/web/components/overlay/setup/overlay-editor.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/components/stream-overlay-urls.tsx",
         "grain": "str",
         "attr": "",
