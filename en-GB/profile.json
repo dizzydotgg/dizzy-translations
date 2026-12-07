@@ -233,7 +233,7 @@
   "profile.payments.status.review": "Under review by Stripe",
   "profile.payments.stripe": "Stripe",
   "profile.payments.unavailable": "Unavailable",
-  "profile.payments.unconfigured": "Payment processing isn't configured on this deployment, so new accounts can't be connected.",
+  "profile.payments.unconfigured": "Card payments aren't set up on this site, so new accounts can't be connected.",
   "profile.player.noGames": "Your characters show up here once you have played an event. Your handle, prefix, pronouns, country and flag live under <link>Public profile</link>.",
   "profile.player.unclaimed": "You haven't claimed a player yet. Find your player on its profile page and claim it to manage your characters here, and your handle, prefix, pronouns, country and flag under Public profile.",
   "profile.premium.addAvatar": "Add one",
