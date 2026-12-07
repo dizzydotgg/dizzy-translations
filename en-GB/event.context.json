@@ -130,7 +130,7 @@
   "event.checkout.paid.title": "Heading of the checkout return page after a successful payment.",
   "event.checkout.pending.body": "On the checkout return page while the payment is being confirmed.",
   "event.checkout.pending.held": "Label beside the amount held by a checkout that has not settled.",
-  "event.checkout.pending.kicker": "Small label over a registration whose payment has not settled yet.",
+  "event.checkout.pending.kicker": "Short status label on a registration whose payment has not settled yet.",
   "event.checkout.pending.panel.body": "Explains a registration whose payment has not settled, and that it will be released if unpaid.",
   "event.checkout.pending.panel.title": "Heading of a registration whose payment has not settled.",
   "event.checkout.pending.title": "Heading of the checkout return page while the payment is being confirmed.",

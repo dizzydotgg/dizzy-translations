@@ -26017,12 +26017,6 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/mobile/app/events/[slug]/register.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
         "file": "apps/mobile/components/register-call.tsx",
         "grain": "str",
         "attr": "",
