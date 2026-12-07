@@ -21,6 +21,7 @@
   "mobile.home.dataExport": "Link under Sign out that opens a copy of everything Dizzy holds about the person, as a file, in the phone's browser.",
   "mobile.home.dataExport.failed": "Alert when the download link could not be made; {error} is the technical reason.",
   "mobile.home.devices": "A link on the app's home screen to the list of devices the account is signed in on. The arrow shows it opens another screen.",
+  "mobile.home.liveNow.truncated": "Under the Live now list on the app's home screen, when more events are happening than the list holds. Explore is the section below it (mobile.home.explore.title).",
   "mobile.home.played": "Beside a suggested community: how many of its events the viewer has played. The × reads as 'times'.",
   "mobile.home.recentSet.a11y": "Read by screen readers for one of the viewer's recent sets. {mine} and {theirs} are the two scores (or ?), the viewer's first.",
   "mobile.home.trend": "After the viewer's rating change: the period it covers. 88d is 88 days.",
