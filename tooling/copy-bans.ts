@@ -20,6 +20,13 @@ export const EM_DASH = "—";
 export const LESS_LABEL = /["'`>]\s*(?:show |see |view )?less\s*["'`<]/i;
 export const LESS_LABEL_TEXT = /^\s*(?:show |see |view )?less\s*$/i;
 
+// The words that fill a sentence when nobody knew what the screen does. Whole
+// words, so "unlocked" (a Premium style) and "elevated" stay legal, and
+// "unlock" is banned only in its slogan. Read over catalogue values alone:
+// in a `.ts` string literal "transform" and its kin are CSS.
+export const PROMO_VOCABULARY =
+  /\b(?:delv(?:e|es|ing)|seamless(?:ly)?|robust|leverag(?:e|es|ing)|elevat(?:e|es|ing)|unlock the power|effortless(?:ly)?|streamlin(?:e|es|ed|ing)|empower(?:s|ed|ing)?|supercharg(?:e|es|ed|ing)|unleash(?:es|ed|ing)?|cutting[- ]edge|next[- ]gen(?:eration)?|intuitive(?:ly)?|game[- ]chang(?:er|ing)|crucial|vital|comprehensive)\b/i;
+
 /** "Scene" for a Community, in any case and either number. */
 export const SCENE_WORD = /\bscenes?\b/i;
 
