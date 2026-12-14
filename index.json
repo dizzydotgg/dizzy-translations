@@ -304,6 +304,12 @@
     "accessibleName": false,
     "sites": [
       {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/set-dialog-rail.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/app/[lang]/[game]/t/[slug]/stage-dialog.tsx",
         "grain": "str",
         "attr": "",
@@ -311,6 +317,18 @@
       },
       {
         "file": "apps/web/app/[lang]/dashboard/scene/seasons/season-eligibility.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/dashboard/site/games/roster-icon.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/playground/playground-tour-steps.ts",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -510,7 +528,7 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/events/[slug]/host-tournament-controls.tsx",
+        "file": "apps/web/app/[lang]/events/[slug]/tournament-dialog.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -570,6 +588,12 @@
     "sites": [
       {
         "file": "apps/web/app/[lang]/[game]/t/[slug]/stage-dialog.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/dashboard/site/games/roster-icon.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -709,7 +733,7 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/events/[slug]/door-desk.tsx",
+        "file": "apps/web/app/[lang]/events/[slug]/tournament-toggle-grid.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -794,12 +818,6 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/entrants-roster.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
         "file": "apps/web/app/[lang]/[game]/t/[slug]/stations-manager.tsx",
         "grain": "str",
         "attr": "",
@@ -825,6 +843,12 @@
       },
       {
         "file": "apps/web/app/[lang]/[game]/t/[slug]/tiebreak-controls.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-check-in-desk.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -1021,12 +1045,6 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-settings-sections.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
         "file": "apps/web/app/[lang]/[game]/t/[slug]/vod-lines.tsx",
         "grain": "str",
         "attr": "",
@@ -1087,7 +1105,19 @@
         "element": ""
       },
       {
+        "file": "apps/web/app/[lang]/events/[slug]/tournament-dialog.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/app/[lang]/events/[slug]/tournament-entry-fees.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/playground/playground-tour-steps.ts",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -1228,6 +1258,12 @@
   "common.action.upload": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/web/app/[lang]/dashboard/site/games/roster-icon.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/web/components/blob-image-field.tsx",
         "grain": "str",
@@ -3916,6 +3952,28 @@
       }
     ]
   },
+  "common.delta.vsDays": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/dashboard/overview/trend.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "common.delta.vsEvents": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/dashboard/scene/overview/scene-overview-panel.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "common.distance": {
     "accessibleName": false,
     "sites": [
@@ -4287,6 +4345,28 @@
       }
     ]
   },
+  "common.error.autoRetry": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/error-panel.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "common.error.autoRetryStatus": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/error-panel.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "common.error.body": {
     "accessibleName": false,
     "sites": [
@@ -4336,17 +4416,6 @@
     "sites": [
       {
         "file": "apps/web/app/global-error.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "common.error.goHome": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/error.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -4628,7 +4697,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/components/filter-bar.tsx",
+        "file": "apps/web/components/sort-control.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -4639,7 +4708,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/components/filter-bar.tsx",
+        "file": "apps/web/components/sort-control.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -5341,23 +5410,6 @@
       }
     ]
   },
-  "common.home.first.nextIn": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/mobile/components/home/first-event.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/components/home/first-event.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
   "common.home.first.nothingOpen": {
     "accessibleName": false,
     "sites": [
@@ -5649,12 +5701,6 @@
         "grain": "str",
         "attr": "",
         "element": ""
-      },
-      {
-        "file": "apps/web/components/home/timeline.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
       }
     ]
   },
@@ -5787,12 +5833,6 @@
         "grain": "str",
         "attr": "",
         "element": ""
-      },
-      {
-        "file": "apps/web/components/home/timeline.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
       }
     ]
   },
@@ -5879,17 +5919,6 @@
       }
     ]
   },
-  "common.home.timeline.entered": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/components/home/timeline.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
   "common.home.timeline.entrants": {
     "accessibleName": false,
     "sites": [
@@ -5914,17 +5943,6 @@
     ]
   },
   "common.home.timeline.eyebrow": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/components/home/timeline.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "common.home.timeline.field": {
     "accessibleName": false,
     "sites": [
       {
@@ -6002,17 +6020,6 @@
       }
     ]
   },
-  "common.home.timeline.notSeeded": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/components/home/timeline.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
   "common.home.timeline.nothingEntered": {
     "accessibleName": false,
     "sites": [
@@ -6040,13 +6047,13 @@
         "element": ""
       },
       {
-        "file": "apps/web/components/home/event-cards.tsx",
+        "file": "apps/mobile/components/home/event-cards.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
       },
       {
-        "file": "apps/web/components/home/timeline.tsx",
+        "file": "apps/web/components/tournament-card.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -6096,17 +6103,6 @@
         "attr": "",
         "element": ""
       },
-      {
-        "file": "apps/web/components/home/timeline.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "common.home.timeline.where": {
-    "accessibleName": false,
-    "sites": [
       {
         "file": "apps/web/components/home/timeline.tsx",
         "grain": "str",
@@ -6238,26 +6234,15 @@
       }
     ]
   },
-  "common.home.via": {
+  "common.image.refused": {
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/mobile/components/home/event-cards.tsx",
+        "file": "apps/web/app/[lang]/dashboard/site/games/roster-icon.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
       },
-      {
-        "file": "apps/web/components/home/event-cards.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "common.image.refused": {
-    "accessibleName": false,
-    "sites": [
       {
         "file": "apps/web/components/banner-field.tsx",
         "grain": "str",
@@ -6337,6 +6322,18 @@
     "accessibleName": false,
     "sites": [
       {
+        "file": "apps/web/app/[lang]/dashboard/site/games/roster-icon.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/dashboard/site/games/roster-icon.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/components/blob-image-field.tsx",
         "grain": "str",
         "attr": "",
@@ -6348,6 +6345,12 @@
     "accessibleName": false,
     "sites": [
       {
+        "file": "apps/web/app/[lang]/dashboard/site/games/roster-icon.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/components/blob-image-field.tsx",
         "grain": "str",
         "attr": "",
@@ -6358,6 +6361,12 @@
   "common.image.uploadFailed": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/web/app/[lang]/dashboard/site/games/roster-icon.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/web/components/blob-image-field.tsx",
         "grain": "str",
@@ -8287,40 +8296,6 @@
       }
     ]
   },
-  "common.optional": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/manual-entrant-controls.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/profile/identity-form.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "common.optionalHint": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/stage-setup-panel.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/events/[slug]/add-tournament-dialog.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
   "common.pagination.firstLabel": {
     "accessibleName": false,
     "sites": [
@@ -9855,6 +9830,17 @@
     ]
   },
   "common.realtime.paused": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/live-paused.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "common.realtime.refreshPaused": {
     "accessibleName": false,
     "sites": [
       {
@@ -12138,6 +12124,12 @@
         "element": ""
       },
       {
+        "file": "apps/web/app/[lang]/events/[slug]/attendees-lens.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/components/site-search.tsx",
         "grain": "str",
         "attr": "",
@@ -12525,23 +12517,6 @@
       },
       {
         "file": "packages/api/src/event-rails.ts",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "packages/api/src/tournament-settings-rail.ts",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "common.settings.node.links": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/settings-panels.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -13605,12 +13580,6 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-settings-sections.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
         "file": "apps/web/app/[lang]/events/[slug]/event-details-model.ts",
         "grain": "str",
         "attr": "",
@@ -13669,13 +13638,13 @@
         "element": ""
       },
       {
-        "file": "apps/web/components/overlay/setup/overlay-editor.tsx",
+        "file": "apps/web/components/overlay/setup/overlay-setup-dialog.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
       },
       {
-        "file": "apps/web/components/overlay/setup/overlay-setup-dialog.tsx",
+        "file": "apps/web/components/overlay/setup/use-overlay-setup.ts",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -13733,12 +13702,6 @@
       },
       {
         "file": "apps/web/app/[lang]/dashboard/scene/seasons/season-form.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/events/[slug]/event-details-fields.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -14015,6 +13978,12 @@
   "common.unit.entrants": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/mobile/components/home/event-cards.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/mobile/components/tournament-card.tsx",
         "grain": "str",
@@ -15430,17 +15399,6 @@
       }
     ]
   },
-  "community.error.home": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/error.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
   "community.error.retry": {
     "accessibleName": false,
     "sites": [
@@ -16825,12 +16783,6 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/players/community-board.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
         "file": "apps/web/components/community/community-rail.tsx",
         "grain": "str",
         "attr": "",
@@ -17372,28 +17324,6 @@
     ]
   },
   "community.stats.characters.chartNone": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/matchup-chart.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "community.stats.characters.chartNote": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/c/[slug]/[game]/stats/matchup-chart.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "community.stats.characters.chartThin": {
     "accessibleName": false,
     "sites": [
       {
@@ -20806,6 +20736,28 @@
       }
     ]
   },
+  "dashboard.community.overview.active.about": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/dashboard/scene/overview/scene-overview-panel.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "dashboard.community.overview.active.note": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/dashboard/scene/overview/scene-overview-panel.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "dashboard.community.overview.empty.body": {
     "accessibleName": false,
     "sites": [
@@ -20829,6 +20781,28 @@
     ]
   },
   "dashboard.community.overview.firstTimers": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/dashboard/scene/overview/scene-overview-panel.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "dashboard.community.overview.firstTimers.about": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/dashboard/scene/overview/scene-overview-panel.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "dashboard.community.overview.firstTimers.note": {
     "accessibleName": false,
     "sites": [
       {
@@ -20911,7 +20885,62 @@
       }
     ]
   },
-  "dashboard.community.overview.players.hint": {
+  "dashboard.community.overview.players.about": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/dashboard/scene/overview/scene-overview-panel.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "dashboard.community.overview.players.note": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/dashboard/scene/overview/scene-overview-panel.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "dashboard.community.overview.players.ranked": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/dashboard/scene/overview/scene-overview-panel.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "dashboard.community.overview.quiet": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/dashboard/scene/overview/scene-overview-panel.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "dashboard.community.overview.quiet.about": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/dashboard/scene/overview/scene-overview-panel.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "dashboard.community.overview.quiet.note": {
     "accessibleName": false,
     "sites": [
       {
@@ -20945,6 +20974,50 @@
     ]
   },
   "dashboard.community.overview.repeat.title": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/dashboard/scene/overview/scene-overview-panel.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "dashboard.community.overview.returned": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/dashboard/scene/overview/scene-overview-panel.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "dashboard.community.overview.returned.about": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/dashboard/scene/overview/scene-overview-panel.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "dashboard.community.overview.returned.note": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/dashboard/scene/overview/scene-overview-panel.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "dashboard.community.overview.returned.of": {
     "accessibleName": false,
     "sites": [
       {
@@ -21010,34 +21083,6 @@
       }
     ]
   },
-  "dashboard.community.overview.trend.run": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/dashboard/scene/overview/scene-overview-panel.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "dashboard.community.overview.trend.window": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/dashboard/scene/overview/scene-overview-panel.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/dashboard/scene/overview/scene-overview-panel.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
   "dashboard.community.overview.turnout": {
     "accessibleName": false,
     "sites": [
@@ -21046,7 +21091,23 @@
         "grain": "str",
         "attr": "",
         "element": ""
-      },
+      }
+    ]
+  },
+  "dashboard.community.overview.turnout.about": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/dashboard/scene/overview/scene-overview-panel.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "dashboard.community.overview.turnout.average": {
+    "accessibleName": false,
+    "sites": [
       {
         "file": "apps/web/app/[lang]/dashboard/scene/overview/scene-overview-panel.tsx",
         "grain": "str",
@@ -21077,17 +21138,6 @@
       }
     ]
   },
-  "dashboard.community.overview.turnout.mean": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/dashboard/scene/overview/scene-overview-panel.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
   "dashboard.community.overview.turnout.newcomers": {
     "accessibleName": false,
     "sites": [
@@ -21099,6 +21149,17 @@
       },
       {
         "file": "apps/web/app/[lang]/dashboard/scene/overview/turnout-chart.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "dashboard.community.overview.turnout.note": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/dashboard/scene/overview/scene-overview-panel.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -23783,17 +23844,6 @@
       }
     ]
   },
-  "dashboard.error.home": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/dashboard/error.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
   "dashboard.error.retry": {
     "accessibleName": false,
     "sites": [
@@ -24377,6 +24427,18 @@
         "grain": "str",
         "attr": "",
         "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/tournament-dialog.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/tournament-dialog.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
       }
     ]
   },
@@ -24385,6 +24447,12 @@
     "sites": [
       {
         "file": "apps/web/app/[lang]/events/[slug]/add-tournament-dialog.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/tournament-dialog.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -24512,12 +24580,6 @@
     "sites": [
       {
         "file": "apps/web/app/[lang]/events/[slug]/add-tournament-dialog.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/events/new/create-event-fields.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -24839,6 +24901,17 @@
       }
     ]
   },
+  "event.attendee.firstEvent": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/door-desk.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "event.attendee.none": {
     "accessibleName": false,
     "sites": [
@@ -25057,6 +25130,50 @@
       }
     ]
   },
+  "event.attendees.column.attendee": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/attendees-lens.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.attendees.column.entered": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/attendees-lens.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.attendees.criteria.entered": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "packages/domain/src/criteria/attendee-criteria.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.attendees.criteria.prefix": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "packages/domain/src/criteria/attendee-criteria.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "event.attendees.dropped": {
     "accessibleName": false,
     "sites": [
@@ -25134,6 +25251,12 @@
     "accessibleName": false,
     "sites": [
       {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-check-in-desk.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/app/[lang]/events/[slug]/attendees-lens.tsx",
         "grain": "str",
         "attr": "",
@@ -25147,6 +25270,17 @@
       },
       {
         "file": "apps/web/app/[lang]/events/[slug]/payments-desk.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.attendees.noneEntered": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/attendees-lens.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -25194,10 +25328,50 @@
         "grain": "str",
         "attr": "",
         "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/attendees-lens.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.attendees.sort.seed": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/attendees-lens.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/attendees-lens.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
       }
     ]
   },
   "event.attendees.spectating": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/attendees-lens.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/attendees-lens.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.attendees.suggestHeading": {
     "accessibleName": false,
     "sites": [
       {
@@ -25243,6 +25417,23 @@
     ]
   },
   "event.attendees.unseeded": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/attendees-lens.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/attendees-lens.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.attendees.view.label": {
     "accessibleName": false,
     "sites": [
       {
@@ -25406,18 +25597,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/events/[slug]/host-tournament-controls.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "event.bracket.delete.description": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/events/[slug]/host-tournament-controls.tsx",
+        "file": "apps/web/app/[lang]/events/[slug]/tournament-dialog.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -25428,7 +25608,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/events/[slug]/host-tournament-controls.tsx",
+        "file": "apps/web/app/[lang]/events/[slug]/tournament-dialog.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -25440,6 +25620,12 @@
     "sites": [
       {
         "file": "apps/mobile/app/events/[slug]/index.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/mobile/components/home/event-cards.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -25729,11 +25915,22 @@
       }
     ]
   },
-  "event.calendar.brackets": {
+  "event.calendar.download": {
     "accessibleName": false,
     "sites": [
       {
-        "file": "packages/domain/src/calendar-entry.ts",
+        "file": "apps/web/app/[lang]/events/[slug]/add-to-calendar.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.calendar.feed": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/add-to-calendar.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -25786,6 +25983,17 @@
     ]
   },
   "event.calendar.scheduleItem": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "packages/domain/src/calendar-entry.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.calendar.tournaments": {
     "accessibleName": false,
     "sites": [
       {
@@ -26168,28 +26376,6 @@
       }
     ]
   },
-  "event.create.description.placeholder": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/events/new/create-event-fields.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "event.create.ends": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/events/new/create-event-fields.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
   "event.create.from.blank": {
     "accessibleName": false,
     "sites": [
@@ -26256,6 +26442,28 @@
       }
     ]
   },
+  "event.create.group.event": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/new/create-event-wizard.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.create.group.tournament": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/new/create-event-wizard.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "event.create.meta.title": {
     "accessibleName": false,
     "sites": [
@@ -26267,95 +26475,7 @@
       }
     ]
   },
-  "event.create.more": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/events/new/create-event-fields.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
   "event.create.name.placeholder": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/events/new/create-event-wizard.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "event.create.online.invalid": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/events/new/create-event-wizard.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "event.create.reporter.label": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/components/events/reporter-field.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "event.create.reporter.organisers": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/components/events/reporter-field.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "event.create.reporter.organisers.description": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/components/events/reporter-field.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "event.create.reporter.players": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/components/events/reporter-field.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "event.create.reporter.players.description": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/components/events/reporter-field.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "event.create.reporter.required": {
     "accessibleName": false,
     "sites": [
       {
@@ -26493,17 +26613,6 @@
       },
       {
         "file": "apps/web/components/create-event-dialog.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "event.create.window": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/events/new/create-event-fields.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -26752,6 +26861,23 @@
       }
     ]
   },
+  "event.desk.node.waitlist": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/event-desk-panels.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "packages/api/src/event-rails.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "event.desk.online": {
     "accessibleName": false,
     "sites": [
@@ -26969,12 +27095,6 @@
         "grain": "str",
         "attr": "",
         "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/events/new/create-event-fields.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
       }
     ]
   },
@@ -26983,12 +27103,6 @@
     "sites": [
       {
         "file": "apps/web/app/[lang]/events/[slug]/event-details-model.ts",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/events/new/create-event-wizard.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -27006,12 +27120,6 @@
       },
       {
         "file": "apps/web/app/[lang]/events/[slug]/event-details-fields.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/events/new/create-event-fields.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -27076,12 +27184,6 @@
         "grain": "str",
         "attr": "",
         "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/events/new/create-event-fields.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
       }
     ]
   },
@@ -27115,12 +27217,6 @@
         "grain": "str",
         "attr": "",
         "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/events/new/create-event-fields.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
       }
     ]
   },
@@ -27129,12 +27225,6 @@
     "sites": [
       {
         "file": "apps/web/app/[lang]/events/[slug]/event-details-fields.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/events/new/create-event-fields.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -27149,12 +27239,6 @@
         "grain": "str",
         "attr": "",
         "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/events/new/create-event-fields.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
       }
     ]
   },
@@ -27163,12 +27247,6 @@
     "sites": [
       {
         "file": "apps/web/app/[lang]/events/[slug]/event-details-fields.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/events/new/create-event-fields.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -27225,13 +27303,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/events/[slug]/event-details-fields.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/events/[slug]/event-details-fields.tsx",
+        "file": "apps/web/app/[lang]/events/[slug]/event-details-form.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -27242,7 +27314,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/events/[slug]/event-details-fields.tsx",
+        "file": "apps/web/app/[lang]/events/[slug]/event-details-form.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -27257,12 +27329,6 @@
         "grain": "str",
         "attr": "",
         "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/events/new/create-event-fields.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
       }
     ]
   },
@@ -27271,12 +27337,6 @@
     "sites": [
       {
         "file": "apps/web/app/[lang]/events/[slug]/event-details-fields.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/events/new/create-event-fields.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -28224,6 +28284,12 @@
         "grain": "str",
         "attr": "",
         "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/registration-form-fields.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
       }
     ]
   },
@@ -28235,21 +28301,16 @@
         "grain": "str",
         "attr": "",
         "element": ""
-      }
-    ]
-  },
-  "event.error.body": {
-    "accessibleName": false,
-    "sites": [
+      },
       {
-        "file": "apps/web/app/[lang]/events/[slug]/error.tsx",
+        "file": "apps/web/app/[lang]/events/[slug]/registration-form-fields.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
       }
     ]
   },
-  "event.error.home": {
+  "event.error.body": {
     "accessibleName": false,
     "sites": [
       {
@@ -28780,7 +28841,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/(overlay)/overlay/stream/[handle]/overview/overview-client.tsx",
+        "file": "apps/web/app/[lang]/(overlay)/overlay/stream/[slug]/overview/overview-client.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -28890,7 +28951,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/(overlay)/overlay/stream/[handle]/stage/stage-client.tsx",
+        "file": "apps/web/components/overlay/stage-frame.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -28924,6 +28985,39 @@
     "sites": [
       {
         "file": "apps/web/components/overlay/upcoming-card.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.overlaySetup.accent": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/overlay/setup/overlay-fields.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.overlaySetup.accent.pick": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/overlay/setup/overlay-fields.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.overlaySetup.accent.reset": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/overlay/setup/overlay-fields.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -29095,6 +29189,28 @@
     "sites": [
       {
         "file": "apps/web/components/overlay/setup/overlay-editor.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.overlaySetup.pin": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/overlay/setup/stage-overlay-control.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.overlaySetup.pin.follow": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/overlay/setup/stage-overlay-control.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -29324,10 +29440,33 @@
         "grain": "str",
         "attr": "",
         "element": ""
+      },
+      {
+        "file": "apps/web/components/overlay/setup/overlay-samples.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
       }
     ]
   },
   "event.overlaySetup.sample.player": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/overlay/setup/overlay-samples.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/components/overlay/setup/overlay-samples.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.overlaySetup.sample.stage": {
     "accessibleName": false,
     "sites": [
       {
@@ -29360,6 +29499,50 @@
       }
     ]
   },
+  "event.overlaySetup.side": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/overlay/setup/overlay-fields.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.overlaySetup.side.both": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/overlay/setup/overlay-fields.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.overlaySetup.side.losers": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/overlay/setup/overlay-fields.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.overlaySetup.side.winners": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/overlay/setup/overlay-fields.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "event.overlaySetup.size": {
     "accessibleName": false,
     "sites": [
@@ -29376,6 +29559,39 @@
     "sites": [
       {
         "file": "apps/web/components/overlay/setup/overlay-setup-dialog.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.overlaySetup.top": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/overlay/setup/overlay-fields.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.overlaySetup.top.all": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/overlay/setup/overlay-fields.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.overlaySetup.top.n": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/overlay/setup/overlay-fields.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -29457,6 +29673,12 @@
   "event.pass.availability.soldOut": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/mobile/app/events/[slug]/register.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/web/components/events/pass-form.ts",
         "grain": "str",
@@ -30533,6 +30755,227 @@
       }
     ]
   },
+  "event.recap.firstWin": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "packages/domain/src/first-event-recap.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "packages/domain/src/first-event-recap.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.recap.firstWinUnscored": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "packages/domain/src/first-event-recap.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "packages/domain/src/first-event-recap.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.recap.gameTaken": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "packages/domain/src/first-event-recap.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "packages/domain/src/first-event-recap.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.recap.next": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/mobile/app/first-event/[slug].tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/first-event/[slug]/page.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.recap.nothingNext": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/mobile/app/first-event/[slug].tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/first-event/[slug]/page.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.recap.playedMany": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "packages/domain/src/first-event-recap.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "packages/domain/src/first-event-recap.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.recap.playedOne": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "packages/domain/src/first-event-recap.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "packages/domain/src/first-event-recap.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.recap.playedTwo": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "packages/domain/src/first-event-recap.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "packages/domain/src/first-event-recap.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.recap.rating": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/mobile/app/first-event/[slug].tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/first-event/[slug]/page.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.recap.ratingUnnamed": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/mobile/app/first-event/[slug].tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/first-event/[slug]/page.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.recap.register": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/mobile/app/first-event/[slug].tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/first-event/[slug]/page.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.recap.sets": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/mobile/app/first-event/[slug].tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/first-event/[slug]/page.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.recap.title": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/mobile/app/first-event/[slug].tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/first-event/[slug]/page.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "event.receipt.entry": {
     "accessibleName": false,
     "sites": [
@@ -30787,6 +31230,18 @@
       },
       {
         "file": "apps/mobile/components/register-call.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/mobile/lib/waitlist.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/components/events/register-call.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -31069,6 +31524,17 @@
       }
     ]
   },
+  "event.register.pass.optionSoldOut": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/registration-form-fields.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "event.register.pass.placeholder": {
     "accessibleName": false,
     "sites": [
@@ -31255,6 +31721,276 @@
       }
     ]
   },
+  "event.register.waitlist.body": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/mobile/lib/waitlist.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/components/events/register-call.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.register.waitlist.held": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/mobile/app/events/[slug]/register.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/mobile/app/events/[slug]/register.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/mobile/components/register-call.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/participation-block.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/registration-form-fields.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/components/events/register-call.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.register.waitlist.join": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/mobile/components/waitlist-action.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/participation-block.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/registration-form-fields.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/registration-form-fields.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/components/events/waitlist-action.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.register.waitlist.leave": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/mobile/components/waitlist-action.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/participation-block.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/registration-form-fields.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/registration-form-fields.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/components/events/waitlist-action.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.register.waitlist.signIn": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/events/waitlist-action.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.register.waitlist.turnDown": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/mobile/components/waitlist-action.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/components/events/waitlist-action.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.register.waitlist.turnDown.confirm": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/mobile/components/waitlist-action.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/components/events/waitlist-action.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.register.waitlist.turnDown.description": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/mobile/components/waitlist-action.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/components/events/waitlist-action.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.register.waitlist.turnDown.keep": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/mobile/components/waitlist-action.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/components/events/waitlist-action.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.register.waitlist.turnDown.title": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/mobile/components/waitlist-action.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/components/events/waitlist-action.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.register.waitlist.waiting.body": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/mobile/lib/waitlist.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/components/events/register-call.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.register.waitlist.waiting.title": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/mobile/app/events/[slug]/register.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/mobile/lib/waitlist.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/registration-form-fields.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/components/events/register-call.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "event.registered.edit": {
     "accessibleName": false,
     "sites": [
@@ -31295,6 +32031,12 @@
     "sites": [
       {
         "file": "apps/mobile/components/register-call.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/components/events/register-call.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -31436,6 +32178,17 @@
       }
     ]
   },
+  "event.registration.waitlisted": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/event-settings-panels.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "event.results.attendedAs": {
     "accessibleName": false,
     "sites": [
@@ -31540,6 +32293,12 @@
     "sites": [
       {
         "file": "apps/web/components/events/event-roles-panel.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/components/events/organiser-table.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -31862,6 +32621,12 @@
   "event.roles.scope.wholeEvent": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/settings-panels.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/web/app/[lang]/events/[slug]/event-settings-panels.tsx",
         "grain": "str",
@@ -32810,17 +33575,11 @@
       }
     ]
   },
-  "event.streamControl.nothingOnStream": {
+  "event.streamControl.overlays": {
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/(control)/control/stream/[handle]/control-window.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/components/events/stream-side-switch.tsx",
+        "file": "apps/web/components/overlay/setup/stage-overlay-control.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -33103,6 +33862,12 @@
     "accessibleName": false,
     "sites": [
       {
+        "file": "apps/web/components/overlay/setup/overlay-editor.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/components/stream-overlay-urls.tsx",
         "grain": "str",
         "attr": "",
@@ -33115,6 +33880,12 @@
     "sites": [
       {
         "file": "apps/web/components/overlay/setup/overlay-editor.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/components/overlay/setup/stage-overlay-control.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -33158,12 +33929,6 @@
   "event.streamSides.heading": {
     "accessibleName": false,
     "sites": [
-      {
-        "file": "apps/web/components/events/stream-side-switch.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
       {
         "file": "apps/web/components/events/stream-side-switch.tsx",
         "grain": "str",
@@ -33271,6 +34036,83 @@
     "sites": [
       {
         "file": "apps/web/app/[lang]/[game]/t/[slug]/streams-settings.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.tournament.cap.none": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/tournament-dialog.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.tournament.cap.note": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/tournament-dialog.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.tournament.delete.idle": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/tournament-dialog.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.tournament.dialog.label": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/tournament-dialog.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.tournament.entrants": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/tournament-dialog.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.tournament.manage.label": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/tournament-toggle-grid.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.tournament.waiting": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/tournament-dialog.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -33577,6 +34419,232 @@
       },
       {
         "file": "apps/web/app/[lang]/events/[slug]/event-listed-control.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.waitlist.desk.closed": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/waitlist-desk.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.waitlist.desk.column.actions": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/waitlist-desk.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.waitlist.desk.column.name": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/waitlist-desk.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.waitlist.desk.empty": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/waitlist-desk.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.waitlist.desk.held": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/waitlist-desk.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.waitlist.desk.joined": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/waitlist-desk.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.waitlist.desk.offer": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/waitlist-desk.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.waitlist.desk.offer.description": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/waitlist-desk.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.waitlist.desk.offer.over": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/waitlist-desk.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.waitlist.desk.offer.title": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/waitlist-desk.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.waitlist.desk.offerNamed": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/waitlist-desk.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.waitlist.desk.order": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/waitlist-desk.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.waitlist.desk.register": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/waitlist-desk.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.waitlist.desk.register.description": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/waitlist-desk.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.waitlist.desk.register.title": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/waitlist-desk.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.waitlist.desk.registerNamed": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/waitlist-desk.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.waitlist.desk.remove": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/waitlist-desk.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/waitlist-desk.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.waitlist.desk.remove.description": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/waitlist-desk.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.waitlist.desk.remove.title": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/waitlist-desk.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.waitlist.desk.removeNamed": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/waitlist-desk.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -34100,6 +35168,12 @@
         "element": ""
       },
       {
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/upcoming/page.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/app/[lang]/series/[slug]/series-tournament-table.tsx",
         "grain": "str",
         "attr": "",
@@ -34163,6 +35237,12 @@
     "sites": [
       {
         "file": "apps/web/app/[lang]/[game]/tournaments/tournament-list-table.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/c/[slug]/[game]/upcoming/page.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -35898,6 +36978,28 @@
     "sites": [
       {
         "file": "apps/mobile/lib/push.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "mobile.recap.none": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/mobile/app/first-event/[slug].tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "mobile.recap.signIn": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/mobile/app/first-event/[slug].tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -37763,6 +38865,28 @@
       }
     ]
   },
+  "notifications.category.waitlistOffer": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "packages/domain/src/notifications.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "notifications.category.waitlistOffer.description": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "packages/domain/src/notifications.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "notifications.category.yearInReview": {
     "accessibleName": false,
     "sites": [
@@ -37992,6 +39116,28 @@
       }
     ]
   },
+  "notifications.push.bracketWaitlistLapsed": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "packages/api/src/notifications/triggers.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "notifications.push.bracketWaitlistOffer": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "packages/api/src/notifications/triggers.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "notifications.push.checkInOpen": {
     "accessibleName": false,
     "sites": [
@@ -38158,6 +39304,17 @@
     ]
   },
   "notifications.push.doubles.restored": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "packages/api/src/notifications/triggers.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "notifications.push.firstEventRecap": {
     "accessibleName": false,
     "sites": [
       {
@@ -38853,6 +40010,50 @@
     ]
   },
   "notifications.push.transfer.orphanClaim": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "packages/api/src/notifications/triggers.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "notifications.push.waitlistLapsed": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "packages/api/src/notifications/triggers.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "notifications.push.waitlistLapsed.rejoin": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "packages/api/src/notifications/triggers.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "notifications.push.waitlistOffer": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "packages/api/src/notifications/triggers.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "notifications.push.waitlistOffer.pastClose": {
     "accessibleName": false,
     "sites": [
       {
@@ -40515,7 +41716,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/lib/criteria/player-criteria.ts",
+        "file": "packages/domain/src/criteria/profile-criteria.ts",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -40570,7 +41771,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/lib/criteria/player-criteria.ts",
+        "file": "packages/domain/src/criteria/profile-criteria.ts",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -40613,6 +41814,18 @@
   "player.edit.prefix.placeholder": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/manual-entrant-controls.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/profile/identity-form.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "apps/web/components/admin/player-edit-parts.tsx",
         "grain": "str",
@@ -47400,6 +48613,17 @@
       }
     ]
   },
+  "tournament.bracket.card.title": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/bracket-match-card.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "tournament.bracket.card.unscored": {
     "accessibleName": false,
     "sites": [
@@ -47921,6 +49145,17 @@
       }
     ]
   },
+  "tournament.bracket.streamFilter": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/bracket-character-filter.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "tournament.bracket.traceHint": {
     "accessibleName": false,
     "sites": [
@@ -48039,6 +49274,12 @@
         "grain": "str",
         "attr": "",
         "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/your-run-rail.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
       }
     ]
   },
@@ -48057,6 +49298,12 @@
     "accessibleName": false,
     "sites": [
       {
+        "file": "apps/web/app/[lang]/events/[slug]/your-run-rail.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "packages/domain/src/bracket-dock.ts",
         "grain": "str",
         "attr": "",
@@ -48067,6 +49314,12 @@
   "tournament.bracketDock.checkIn.status": {
     "accessibleName": false,
     "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/your-run-rail.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
       {
         "file": "packages/domain/src/bracket-dock.ts",
         "grain": "str",
@@ -49198,7 +50451,7 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/events/[slug]/door-desk.tsx",
+        "file": "apps/web/components/check-in-desk.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -49209,13 +50462,13 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/entrants-roster.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-check-in-desk.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/entrants-roster.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-check-in-desk.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -49226,7 +50479,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/entrants-roster.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-check-in-desk.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -49237,7 +50490,51 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/entrants-roster.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-check-in-desk.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "tournament.checkIn.desk.find": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-check-in-desk.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "tournament.checkIn.desk.find.placeholder": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-check-in-desk.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "tournament.checkIn.desk.since": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/check-in-desk.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "tournament.checkIn.desk.tally": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-check-in-desk.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -49248,7 +50545,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/entrants-roster.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-check-in-desk.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -49259,7 +50556,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/entrants-roster.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-check-in-desk.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -49276,19 +50573,13 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/entrants-roster.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
         "file": "apps/web/app/[lang]/[game]/t/[slug]/participation-block.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/events/[slug]/door-desk.tsx",
+        "file": "apps/web/components/check-in-desk.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -49299,7 +50590,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/entrants-roster.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-check-in-desk.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -49310,7 +50601,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/entrants-roster.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-check-in-desk.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -49321,7 +50612,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/entrants-roster.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-check-in-desk.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -49332,7 +50623,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/entrants-roster.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-check-in-desk.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -49343,7 +50634,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/entrants-roster.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-check-in-desk.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -49354,7 +50645,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/entrants-roster.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-check-in-desk.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -49365,7 +50656,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/entrants-roster.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-check-in-desk.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -49376,7 +50667,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/entrants-roster.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-check-in-desk.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -49387,7 +50678,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/entrants-roster.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-check-in-desk.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -49398,7 +50689,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/entrants-roster.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-check-in-desk.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -49409,7 +50700,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/entrants-roster.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-check-in-desk.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -49420,7 +50711,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/entrants-roster.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-check-in-desk.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -49431,7 +50722,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/entrants-roster.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-check-in-desk.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -49453,7 +50744,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/entrants-roster.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-check-in-desk.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -49464,7 +50755,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/entrants-roster.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-check-in-desk.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -49475,13 +50766,13 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/entrants-roster.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-check-in-desk.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/entrants-roster.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-check-in-desk.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -49499,22 +50790,11 @@
       }
     ]
   },
-  "tournament.checkIn.out": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/entrants-roster.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
   "tournament.checkIn.outNamed": {
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/entrants-roster.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-check-in-desk.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -49525,7 +50805,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/entrants-roster.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-check-in-desk.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -49536,7 +50816,7 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/entrants-roster.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-check-in-desk.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -50300,7 +51580,7 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/sets-table.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/sets-table-score.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -50436,6 +51716,12 @@
         "element": ""
       },
       {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-check-in-desk.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/app/[lang]/events/[slug]/attendees-strip.tsx",
         "grain": "str",
         "attr": "",
@@ -50460,6 +51746,12 @@
       },
       {
         "file": "apps/web/app/[lang]/[game]/t/[slug]/entrants-roster.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-check-in-desk.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -50813,17 +52105,6 @@
       },
       {
         "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-standings.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "tournament.error.allEvents": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/error.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -53953,6 +55234,17 @@
       }
     ]
   },
+  "tournament.participation.full": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/participation-block.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "tournament.participation.paidAtCheckout": {
     "accessibleName": false,
     "sites": [
@@ -54032,6 +55324,17 @@
         "attr": "",
         "element": ""
       },
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/participation-block.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "tournament.participation.waitlist.waiting": {
+    "accessibleName": false,
+    "sites": [
       {
         "file": "apps/web/app/[lang]/[game]/t/[slug]/participation-block.tsx",
         "grain": "str",
@@ -56306,6 +57609,23 @@
       }
     ]
   },
+  "tournament.rail.checkIn": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/rail-nav.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-rail.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "tournament.rail.entrants": {
     "accessibleName": false,
     "sites": [
@@ -56472,12 +57792,6 @@
         "grain": "str",
         "attr": "",
         "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/events/new/create-event-fields.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
       }
     ]
   },
@@ -56497,12 +57811,6 @@
     "sites": [
       {
         "file": "apps/web/app/[lang]/events/[slug]/add-tournament-dialog.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/events/new/create-event-fields.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -59532,6 +60840,12 @@
         "grain": "str",
         "attr": "",
         "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-check-in-desk.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
       }
     ]
   },
@@ -59598,6 +60912,12 @@
         "grain": "str",
         "attr": "",
         "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-check-in-desk.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
       }
     ]
   },
@@ -59606,18 +60926,6 @@
     "sites": [
       {
         "file": "apps/mobile/app/tournaments/[id]/sets.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/entrants-roster.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/sets-table.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -59675,6 +60983,12 @@
     "sites": [
       {
         "file": "apps/web/app/[lang]/[game]/t/[slug]/entrants-roster.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-check-in-desk.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -59814,12 +61128,6 @@
       },
       {
         "file": "apps/web/app/[lang]/events/[slug]/add-tournament-dialog.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/events/new/create-event-fields.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -61350,12 +62658,6 @@
         "grain": "str",
         "attr": "",
         "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/set-dialog-rail.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
       }
     ]
   },
@@ -61606,7 +62908,18 @@
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/sets-table.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/sets-table-score.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "tournament.sets.details.streamed": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/sets-table-score.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -61690,7 +63003,7 @@
       }
     ]
   },
-  "tournament.sets.sort.label": {
+  "tournament.sets.shown": {
     "accessibleName": false,
     "sites": [
       {
@@ -61700,7 +63013,35 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/sets-table.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/sets-shown-select.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "tournament.sets.shown.all": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/mobile/app/tournaments/[id]/sets.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/sets-shown-select.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "tournament.sets.sort.label": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/mobile/app/tournaments/[id]/sets.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -61762,7 +63103,53 @@
     "accessibleName": false,
     "sites": [
       {
+        "file": "packages/api/src/overlay/stage-pins.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "packages/domain/src/sets-list.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "tournament.sets.streamed": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/mobile/app/tournaments/[id]/sets.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/bracket-match-card.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/sets-shown-select.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/sets-table.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "tournament.sets.streamedNumber": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/mobile/components/set-row.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -62030,12 +63417,6 @@
         "grain": "str",
         "attr": "",
         "element": ""
-      },
-      {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-settings-sections.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
       }
     ]
   },
@@ -62209,17 +63590,6 @@
     "sites": [
       {
         "file": "apps/web/components/series-picker.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "tournament.settings.slug.invalid": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/tournament-settings-sections.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -64795,11 +66165,55 @@
       }
     ]
   },
+  "tournament.streams.overlay.elsewhere": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/producer-overlay.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "tournament.streams.overlay.on": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/producer-overlay.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "tournament.streams.overlay.stop": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/producer-overlay.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "tournament.streams.overlay.use": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/producer-overlay.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "tournament.streams.overlays.title": {
     "accessibleName": false,
     "sites": [
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/streams-settings.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/producer-overlay.tsx",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -64807,6 +66221,17 @@
     ]
   },
   "tournament.streams.popOut": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/stream-queue-settings.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "tournament.streams.popOutFor": {
     "accessibleName": false,
     "sites": [
       {
@@ -65222,6 +66647,17 @@
       }
     ]
   },
+  "tournament.vod.empty": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/vod-lines.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "tournament.vod.group.official": {
     "accessibleName": false,
     "sites": [
@@ -65265,7 +66701,13 @@
         "element": ""
       },
       {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/vod-lines.tsx",
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/settings-panels.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "packages/api/src/tournament-settings-rail.ts",
         "grain": "str",
         "attr": "",
         "element": ""
@@ -65541,6 +66983,17 @@
     ]
   },
   "tournament.walkUp.under18Note": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/manual-entrant-controls.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "tournament.walkUp.waitlisted": {
     "accessibleName": false,
     "sites": [
       {

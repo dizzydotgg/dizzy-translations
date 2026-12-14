@@ -75,7 +75,7 @@
   "profile.host.column.date": "Hosted events column: when the event starts.",
   "profile.host.column.event": "Hosted events column: the event's name.",
   "profile.host.column.registration": "Hosted events column: whether sign-ups are open.",
-  "profile.host.column.tournaments": "Hosted events column: how many brackets the event has.",
+  "profile.host.column.tournaments": "Hosted events column: how many tournaments the event has.",
   "profile.host.empty": "Hosted events table: this person runs no events.",
   "profile.host.empty.search": "Hosted events table: the search found nothing.",
   "profile.host.registration.always": "Registration state: open, with no opening or closing date set.",

@@ -1,7 +1,6 @@
 {
   "common.apiKeys.intro": "A key grants read-only access to the public API at <code>/api/v1/</code>, 60 requests a minute each. A key is shown once, when it is made. Anyone holding one reads the API as you, so keep it somewhere private and revoke any you no longer recognise. <link>Read the API docs</link>.",
   "common.feedback.bugPlaceholder": "Steps to reproduce, expected vs actual behaviour",
-  "common.image.removeDescription": "It comes off straight away. You can upload another at any time.",
   "community.powerRanking.honourableMentions": "{n, plural, one {honourable mention} other {honourable mentions}}",
   "community.powerRanking.mark.mention": "Honourable mention from {community}, {season}",
   "community.powerRanking.mentionsHeading": "Honourable mentions",
@@ -17,7 +16,7 @@
   "event.organiser.empty": "No organisers yet.",
   "event.organiser.remove.confirmTitle": "Remove {name} as an organiser?",
   "event.organiser.search.label": "Search users to add as organiser",
-  "event.payments.extra.help": "Optional labelled percentages added to every order (e.g. “VAT at 20%”). They apply to all payment methods.",
+  "event.payments.extra.help": "Percentages added to every order, such as VAT at 20%.",
   "event.receipt.noCurrency": "This event hasn't set a currency yet, so these can't be totalled. The host will confirm what you owe.",
   "event.roles.hostScoped": "Scoped to a tournament, a Host is credited as that bracket's organiser (a guest host) without gaining event-wide authority.",
   "event.roles.revoke.description": "Scope: {scope}. They lose what it lets them do straight away. It can be granted again later.",
