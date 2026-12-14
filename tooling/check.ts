@@ -24,13 +24,17 @@
 //
 // Usage: `bun scripts/translations/check.ts [dir]`.
 
-import { relative } from "node:path";
+import { existsSync, readFileSync } from "node:fs";
+import { join, relative } from "node:path";
 import { SIGNIFIERS } from "./ai-signifiers.ts";
 import {
   EM_DASH,
   IDENTIFIER_CHUNK,
+  ITS_WORD,
   LESS_LABEL_TEXT,
+  OPENS_ON_IT,
   PROMO_VOCABULARY,
+  OPTIONAL_MARK,
   SCENE_WORD,
 } from "./copy-bans.ts";
 import {
@@ -40,6 +44,14 @@ import {
 import { flattenFiles } from "./catalogue/files";
 import { SOURCE_LOCALE } from "./i18n/locales";
 import { DEFAULT_MESSAGES_DIR, readMessagesDir } from "./read.ts";
+
+/** The keys that said "its" before the ban: scripts/copy-its.json. The
+ *  public translations repository runs this file without the list, and its
+ *  English arrives from here already held to the ban, so there it stands down. */
+const ITS_FILE = join(import.meta.dir, "..", "copy-its.json");
+const ITS_KNOWN: ReadonlySet<string> | null = existsSync(ITS_FILE)
+  ? new Set(JSON.parse(readFileSync(ITS_FILE, "utf8")) as string[])
+  : null;
 
 export const PROSE_BANS: ProseBan[] = [
   ...SIGNIFIERS.map(
@@ -60,6 +72,12 @@ export const PROSE_BANS: ProseBan[] = [
     test: (text) => LESS_LABEL_TEXT.test(text),
   },
   {
+    label:
+      "marks a field optional (docs/agents/ui-copy.md, A required field carries the asterisk). Drop the mark; asterisk the required fields instead",
+    scope: "source",
+    test: (text) => OPTIONAL_MARK.test(text),
+  },
+  {
     label: '"scene"',
     scope: "english",
     test: (text) => SCENE_WORD.test(text) && !IDENTIFIER_CHUNK.test(text),
@@ -69,6 +87,19 @@ export const PROSE_BANS: ProseBan[] = [
       "a promotional word (docs/agents/ui-copy.md, Other tells to avoid). Say what the thing does",
     scope: "english",
     test: (text) => PROMO_VOCABULARY.test(text),
+  },
+  {
+    label:
+      'opens on "It" (docs/agents/ui-copy.md, Name the thing). Say what "it" is',
+    scope: "english",
+    test: (text) => OPENS_ON_IT.test(text),
+  },
+  {
+    label:
+      'says "its" (docs/agents/ui-copy.md, Name the thing). Name the noun, or drop the pronoun',
+    scope: "english",
+    test: (text, key) =>
+      ITS_KNOWN !== null && ITS_WORD.test(text) && !ITS_KNOWN.has(key),
   },
 ];
 
@@ -85,14 +116,36 @@ if (read.errors.length > 0) {
   process.exit(1);
 }
 
-const problems = checkCatalogues({
-  manifest: read.manifest,
-  files: read.files,
-  index: read.index,
-  bases: read.bases,
-  glossaries: read.glossaries,
-  prose: PROSE_BANS,
-});
+const problems = [
+  ...checkCatalogues({
+    manifest: read.manifest,
+    files: read.files,
+    index: read.index,
+    bases: read.bases,
+    glossaries: read.glossaries,
+    prose: PROSE_BANS,
+  }),
+  ...staleIts(),
+];
+
+/** A listed key that no longer says "its" leaves the list, so the list only
+ *  shrinks and a key cleaned up cannot take the word back. Read against the
+ *  real catalogue only: the list names its keys, not a fixture's. */
+function staleIts() {
+  if (ITS_KNOWN === null || dir !== DEFAULT_MESSAGES_DIR) return [];
+  const english = ["en-GB", "en-US"].map((code) =>
+    flattenFiles(read.files[code] ?? {})
+  );
+  return [...ITS_KNOWN]
+    .filter((key) => !english.some((c) => ITS_WORD.test(c[key] ?? "")))
+    .map((key) => ({
+      guard: "prose" as const,
+      file: "scripts/copy-its.json",
+      key,
+      message:
+        'no longer says "its": delete the line from scripts/copy-its.json',
+    }));
+}
 
 if (problems.length > 0) {
   console.error(

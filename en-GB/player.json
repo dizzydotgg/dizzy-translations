@@ -153,7 +153,7 @@
   "player.criteria.blurb.winrate": "their win rate",
   "player.edit.characters": "{game} characters",
   "player.edit.name": "Name",
-  "player.edit.prefix.placeholder": "Sponsor / clan (optional)",
+  "player.edit.prefix.placeholder": "Sponsor / clan",
   "player.edit.section.characters": "Characters",
   "player.edit.slug": "Slug",
   "player.edit.slug.placeholder": "Used in the profile URL",

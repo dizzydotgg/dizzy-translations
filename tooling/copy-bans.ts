@@ -27,6 +27,34 @@ export const LESS_LABEL_TEXT = /^\s*(?:show |see |view )?less\s*$/i;
 export const PROMO_VOCABULARY =
   /\b(?:delv(?:e|es|ing)|seamless(?:ly)?|robust|leverag(?:e|es|ing)|elevat(?:e|es|ing)|unlock the power|effortless(?:ly)?|streamlin(?:e|es|ed|ing)|empower(?:s|ed|ing)?|supercharg(?:e|es|ed|ing)|unleash(?:es|ed|ing)?|cutting[- ]edge|next[- ]gen(?:eration)?|intuitive(?:ly)?|game[- ]chang(?:er|ing)|crucial|vital|comprehensive)\b/i;
 
+// A string that opens on "It" leans on a title or a heading for what "it" is,
+// and the reader has to look back to find out. Name the thing ("Your place
+// goes to…", #4281). Only the opening word: a later sentence's "It" follows
+// one that names its noun. An ICU branch's opening counts too: the reader
+// meets the branch as the whole string. Case-sensitive, so "Items" passes;
+// "Its" is ITS_WORD's.
+export const OPENS_ON_IT = /(?:^|\{)\s*It(?:'s|’s)?\s/;
+
+// "Its" anywhere in a string: the same look back up the page, mid-sentence
+// ("including its entrants"). Name the noun, or drop the pronoun ("including
+// entrants and results"). Held as a ratchet: scripts/copy-its.json lists the
+// keys that said "its" when the ban came in, and may only shrink.
+export const ITS_WORD = /\bits\b/i;
+
+// A field marked optional in its label or placeholder: "Label (optional)", a
+// bare "Optional", "Optional public description". A required field carries
+// the asterisk and an optional one carries no mark (docs/agents/ui-copy.md,
+// A required field carries the asterisk). Read over a whole string, so
+// "a partner is optional" in a sentence stays legal.
+export const OPTIONAL_MARK = /\(optional\)\s*[.:]?\s*$|^\s*optional\b/i;
+
+// Files that describe a field in prose rather than label one, which
+// OPTIONAL_MARK leaves alone: the legal texts ("your email address, if you
+// want a reply (optional, ...)") and the results format's API reference
+// ("Optional. The address of ...").
+export const NOT_A_FORM =
+  /^(apps\/web\/lib\/(terms|privacy-notice(-sections)?)\.ts|packages\/contract\/src\/results-document\.ts)$/;
+
 /** "Scene" for a Community, in any case and either number. */
 export const SCENE_WORD = /\bscenes?\b/i;
 

@@ -82,17 +82,15 @@ export type Problem = {
   message: string;
 };
 
-/**
- * A word-level ban supplied by the caller, since the pattern lists live with
- * `check:copy`. `every-locale` bans cross the language boundary (an AI
- * signifier is wrong in any language); `english` bans are about English
- * register (the em-dash, "Less", "scene") and apply to the source locale and
- * its variants only.
- */
+/** A word-level ban supplied by the caller: its patterns live with `check:copy`. */
 export type ProseBan = {
   label: string;
-  scope: "every-locale" | "english";
-  test: (text: string) => boolean;
+  /** `every-locale` crosses languages (an AI signifier is wrong in any);
+   *  `english` is register (em-dash, "Less", "scene") over en-GB and its
+   *  variants; `source` is en-GB alone, since en-US is mirrored. */
+  scope: "every-locale" | "english" | "source";
+  /** `key` lets a ban hold a ratchet: the keys that predate it. */
+  test: (text: string, key: string) => boolean;
 };
 
 export type GuardInput = {
@@ -730,11 +728,13 @@ function checkProse(
 ) {
   for (const code of declared) {
     const english = code === SOURCE_LOCALE || isVariantLocale(code);
-    const bans = prose.filter((ban) => ban.scope !== "english" || english);
+    const source = code === SOURCE_LOCALE;
+    const reach = { "every-locale": true, english, source };
+    const bans = prose.filter((ban) => reach[ban.scope]);
     for (const [key, value] of Object.entries(catalogues.get(code)!)) {
       if (value === "") continue;
       for (const ban of bans) {
-        if (!ban.test(value)) continue;
+        if (!ban.test(value, key)) continue;
         problems.push({
           guard: "prose",
           locale: code,

@@ -4,7 +4,6 @@
   "dashboard.communitySearch.searching": "Shown in a community search while results load.",
   "dashboard.communitySearch.trigger": "Button at the end of the dashboard's community tabs: opens a search for any other community (site operators).",
   "dashboard.error.body": "First paragraph of the dashboard error.",
-  "dashboard.error.home": "Link back to the dashboard's first page.",
   "dashboard.error.retry": "Second paragraph of the dashboard error; a reference code is shown below it.",
   "dashboard.error.title": "Title shown when a dashboard panel fails to load.",
   "dashboard.masthead.community": "Eyebrow over a community dashboard's heading.",
