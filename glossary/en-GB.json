@@ -19,6 +19,7 @@
   },
   "entrant": {
     "use": "entrant",
+    "avoid": ["roster"],
     "note": "Whoever is taking part in a tournament: one player, or a team of two in doubles."
   },
   "stage": {

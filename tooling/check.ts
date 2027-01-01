@@ -30,7 +30,7 @@ import { SIGNIFIERS } from "./ai-signifiers.ts";
 import {
   EM_DASH,
   IDENTIFIER_CHUNK,
-  ITS_WORD,
+  IT_WORD,
   LESS_LABEL_TEXT,
   OPENS_ON_IT,
   PROMO_VOCABULARY,
@@ -45,12 +45,12 @@ import { flattenFiles } from "./catalogue/files";
 import { SOURCE_LOCALE } from "./i18n/locales";
 import { DEFAULT_MESSAGES_DIR, readMessagesDir } from "./read.ts";
 
-/** The keys that said "its" before the ban: scripts/copy-its.json. The
+/** The keys that said "it" or "its" before the ban: scripts/copy-it.json. The
  *  public translations repository runs this file without the list, and its
  *  English arrives from here already held to the ban, so there it stands down. */
-const ITS_FILE = join(import.meta.dir, "..", "copy-its.json");
-const ITS_KNOWN: ReadonlySet<string> | null = existsSync(ITS_FILE)
-  ? new Set(JSON.parse(readFileSync(ITS_FILE, "utf8")) as string[])
+const IT_FILE = join(import.meta.dir, "..", "copy-it.json");
+const IT_KNOWN: ReadonlySet<string> | null = existsSync(IT_FILE)
+  ? new Set(JSON.parse(readFileSync(IT_FILE, "utf8")) as string[])
   : null;
 
 export const PROSE_BANS: ProseBan[] = [
@@ -96,10 +96,10 @@ export const PROSE_BANS: ProseBan[] = [
   },
   {
     label:
-      'says "its" (docs/agents/ui-copy.md, Name the thing). Name the noun, or drop the pronoun',
+      'says "it" or "its" (docs/agents/ui-copy.md, Name the thing). Name the noun, or drop the pronoun',
     scope: "english",
     test: (text, key) =>
-      ITS_KNOWN !== null && ITS_WORD.test(text) && !ITS_KNOWN.has(key),
+      IT_KNOWN !== null && IT_WORD.test(text) && !IT_KNOWN.has(key),
   },
 ];
 
@@ -125,25 +125,25 @@ const problems = [
     glossaries: read.glossaries,
     prose: PROSE_BANS,
   }),
-  ...staleIts(),
+  ...staleIt(),
 ];
 
-/** A listed key that no longer says "its" leaves the list, so the list only
+/** A listed key that no longer says "it" or "its" leaves the list, so the list only
  *  shrinks and a key cleaned up cannot take the word back. Read against the
  *  real catalogue only: the list names its keys, not a fixture's. */
-function staleIts() {
-  if (ITS_KNOWN === null || dir !== DEFAULT_MESSAGES_DIR) return [];
+function staleIt() {
+  if (IT_KNOWN === null || dir !== DEFAULT_MESSAGES_DIR) return [];
   const english = ["en-GB", "en-US"].map((code) =>
     flattenFiles(read.files[code] ?? {})
   );
-  return [...ITS_KNOWN]
-    .filter((key) => !english.some((c) => ITS_WORD.test(c[key] ?? "")))
+  return [...IT_KNOWN]
+    .filter((key) => !english.some((c) => IT_WORD.test(c[key] ?? "")))
     .map((key) => ({
       guard: "prose" as const,
-      file: "scripts/copy-its.json",
+      file: "scripts/copy-it.json",
       key,
       message:
-        'no longer says "its": delete the line from scripts/copy-its.json',
+        'no longer says "it" or "its": delete the line from scripts/copy-it.json',
     }));
 }
 

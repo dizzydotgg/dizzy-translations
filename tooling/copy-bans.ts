@@ -32,14 +32,15 @@ export const PROMO_VOCABULARY =
 // goes to…", #4281). Only the opening word: a later sentence's "It" follows
 // one that names its noun. An ICU branch's opening counts too: the reader
 // meets the branch as the whole string. Case-sensitive, so "Items" passes;
-// "Its" is ITS_WORD's.
+// "It" and "its" anywhere else are IT_WORD's.
 export const OPENS_ON_IT = /(?:^|\{)\s*It(?:'s|’s)?\s/;
 
-// "Its" anywhere in a string: the same look back up the page, mid-sentence
-// ("including its entrants"). Name the noun, or drop the pronoun ("including
-// entrants and results"). Held as a ratchet: scripts/copy-its.json lists the
-// keys that said "its" when the ban came in, and may only shrink.
-export const ITS_WORD = /\bits\b/i;
+// "It" or "its" anywhere in a string: the same look back up the page,
+// mid-sentence ("including its entrants", "only your staff can see it"). Name
+// the noun, or drop the pronoun ("including entrants and results", "only your
+// staff can see the event"). Held as a ratchet: scripts/copy-it.json lists the
+// keys that said either word when the ban came in, and may only shrink.
+export const IT_WORD = /\bits?\b/i;
 
 // A field marked optional in its label or placeholder: "Label (optional)", a
 // bare "Optional", "Optional public description". A required field carries

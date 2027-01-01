@@ -1,5 +1,4 @@
 {
-  "series.admin": "Accessible name of the band holding the series' create-event door, shown only to those who may run it.",
   "series.empty": "A series page with no tournaments in it.",
   "series.honours.fewer": "Button collapsing the series' list of past winners back to the first few.",
   "series.honours.more": "Button expanding the series' list of past winners; {n} is how many more there are. Keep the <b> tags around the number.",
