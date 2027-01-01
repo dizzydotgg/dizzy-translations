@@ -36,7 +36,7 @@
   "notifications.category.yearInReview": "Name of a notification setting: the once-a-year notice that a player's year in review, a deck of cards about their year, is ready.",
   "notifications.discord.checkInOpen": "Posted once in a community's Discord channel when an online tournament opens check-in, with a Check in button under it. Entrants confirm they are present, or they are dropped from the bracket when it starts.",
   "notifications.discord.checkInOpen.waiting": "The line under the check-in announcement in Discord. {players} is a list of the entrants who have not checked in yet, as Discord mentions.",
-  "notifications.discord.flip": "The label of a button under a set's call in a community's Discord channel. Pressing it flips a coin for who hosts the set, or who is player one, and posts who won the flip.",
+  "notifications.discord.vs.round": "One set in a call posted in a community's Discord channel. {round} is the short name of the set's round, such as W1, L2, GF or R3, and stays as it is. {a} and {b} are the two sides, each a Discord mention or a name.",
   "notifications.email.footer": "The last paragraph of every email Dizzy sends about a person's account. It says the email is a message about their account, never marketing, and gives the address to write to. The address stays as it is.",
   "notifications.email.moderation.appealLink": "A line near the end of an email about a moderator's decision. {url} is the full web address of the form that appeals the decision.",
   "notifications.email.moderation.closed": "The subject and first line of the email sent when a site moderator closed (deleted) the person's account for breaking the Terms. There is no notice on Dizzy for this, because the account no longer exists.",

@@ -14,10 +14,12 @@
   "dashboard.nav.community.events": "Community dashboard panel.",
   "dashboard.nav.community.identity": "Community dashboard panel: the community's description, logo and link.",
   "dashboard.nav.community.inclusions": "Community dashboard panel: other communities and events this one's board takes in.",
+  "dashboard.nav.community.integrations": "Community dashboard panel: outside services connected to the community, such as the Discord bot.",
   "dashboard.nav.community.moderators": "Community dashboard panel: the community's staff.",
   "dashboard.nav.community.overview": "Community dashboard panel.",
   "dashboard.nav.community.players": "Community dashboard panel: everyone who has entered one of the community's events.",
   "dashboard.nav.community.provisional": "Community dashboard panel: walk-up players not yet matched to a profile.",
+  "dashboard.nav.community.rulesets": "Sidebar link to the community's Rulesets panel: how its games are played (stages, characters, bans and picks).",
   "dashboard.nav.community.seasons": "Community dashboard panel: the community's ranking seasons.",
   "dashboard.nav.community.series": "Community dashboard panel: recurring event series.",
   "dashboard.nav.group.compliance": "Site dashboard rail group: reports, complaints, privacy requests, takedowns, the moderation log and data retention.",
@@ -50,6 +52,6 @@
   "dashboard.overview.games.entrantsInBrackets": "Caption under a game in the dashboard's games chart; {entrants} is an already-formatted count of entrants, {n} how many tournaments they played in.",
   "dashboard.overview.games.ofEntrants": "Games chart tooltip, after a percentage: that game's share of all entrants.",
   "dashboard.overview.games.series": "Name of the series in the dashboard's games chart.",
-  "dashboard.overview.roster.series": "Name of the one series in the dashboard's roster chart.",
-  "dashboard.overview.roster.window": "Roster chart tooltip, under the player count: the trailing window the count covers. The bold part is drawn as a figure."
+  "dashboard.overview.roster.series": "Name of the one series in the dashboard's active-players chart.",
+  "dashboard.overview.roster.window": "Active-players chart tooltip, under the player count: the trailing window the count covers. The bold part is drawn as a figure."
 }

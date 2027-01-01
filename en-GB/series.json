@@ -1,5 +1,4 @@
 {
-  "series.admin": "Series admin",
   "series.empty": "No tournaments yet.",
   "series.honours.fewer": "Fewer",
   "series.honours.more": "<b>{n, number}</b> more",
