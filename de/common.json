@@ -869,6 +869,7 @@
   "common.settings.node.roles": "Rollen & Team",
   "common.settings.title": "Einstellungen",
   "common.setupHealth.clear": "Alles sieht gut aus. Keine Probleme gefunden.",
+  "common.setupHealth.warning": "",
   "common.share.button": "",
   "common.share.cardAlt": "",
   "common.share.code": "",

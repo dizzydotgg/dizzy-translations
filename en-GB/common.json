@@ -869,6 +869,7 @@
   "common.settings.node.roles": "Roles & staff",
   "common.settings.title": "Settings",
   "common.setupHealth.clear": "Everything looks ready. No issues spotted.",
+  "common.setupHealth.warning": "Needs fixing:",
   "common.share.button": "Share",
   "common.share.cardAlt": "The picture a link to {name} shows when it is posted",
   "common.share.code": "Code",
