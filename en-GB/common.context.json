@@ -732,6 +732,7 @@
   "common.settings.node.roles": "A node in the Settings tree on both pages, and its panel's title: who hosts and staffs the event or tournament.",
   "common.settings.title": "The gear row in the side rail of an event or tournament page that opens the Settings tree.",
   "common.setupHealth.clear": "Shown in place of a setup checklist when nothing needs attention.",
+  "common.setupHealth.warning": "Read out by screen readers before a setup checklist row that is a warning, in place of the amber warning triangle sighted readers see. The row's own sentence follows.",
   "common.share.button": "Icon button on a tournament, event, community or player page: opens the dialog to share a link to it or embed it on another website.",
   "common.share.cardAlt": "Alt text of the card picture in the share dialog; {name} is what is shared.",
   "common.share.code": "Label of the field holding the code another website pastes to embed the page.",

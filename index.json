@@ -12846,6 +12846,17 @@
       }
     ]
   },
+  "common.setupHealth.warning": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/components/panels/setup-health-list.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "common.share.button": {
     "accessibleName": false,
     "sites": [
@@ -36011,6 +36022,17 @@
       }
     ]
   },
+  "event.settings.health.changeDates": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/event-settings-panels.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "event.settings.health.reopen": {
     "accessibleName": false,
     "sites": [
@@ -36472,6 +36494,17 @@
       }
     ]
   },
+  "event.setupHealth.noTournamentOnDates": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "packages/api/src/event-setup-health.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "event.setupHealth.passPriceNoCurrency": {
     "accessibleName": false,
     "sites": [
@@ -36495,6 +36528,17 @@
     ]
   },
   "event.setupHealth.streamNotRouted": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "packages/api/src/event-setup-health.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "event.setupHealth.tournamentOffDates": {
     "accessibleName": false,
     "sites": [
       {
@@ -68323,6 +68367,17 @@
       }
     ]
   },
+  "tournament.settings.health.eventDates": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/settings-panels.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "tournament.settings.health.openSignups": {
     "accessibleName": false,
     "sites": [
@@ -68824,6 +68879,17 @@
     ]
   },
   "tournament.setupHealth.noStages": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "packages/api/src/tournament-setup-health.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
+  "tournament.setupHealth.offEventDates": {
     "accessibleName": false,
     "sites": [
       {
