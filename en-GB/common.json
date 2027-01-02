@@ -280,6 +280,7 @@
   "common.error.tryAgain": "Try again",
   "common.eventMeta.entrantsIn": "in",
   "common.eventMeta.online": "Online",
+  "common.eventPath.label": "Event and tournaments",
   "common.eventStrength.notRated": "Not rated in {pool} yet",
   "common.eventStrength.title": "{value} of {max} in {pool}, over {n, plural, one {{n} rated entrant} other {{n} rated entrants}}",
   "common.feedback.another": "Submit another",

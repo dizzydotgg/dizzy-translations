@@ -255,6 +255,7 @@
   "common.error.title": "Title of the page shown when a page fails to load.",
   "common.eventMeta.entrantsIn": "Follows an entrant count on an event card when there is no cap: \"12 in\" means twelve people have registered.",
   "common.eventMeta.online": "The place an online-only event card shows in place of an address.",
+  "common.eventPath.label": "Accessible name of the bar under the site navigation on an event's page and on each of its tournaments' pages. The bar links the event, then each of its tournaments, and marks the page being read.",
   "common.eventStrength.notRated": "Tooltip for a tournament with no strength figure; {pool} is the rating pool's name.",
   "common.eventStrength.title": "Tooltip on an event-strength figure; {value} and {max} are already-formatted numbers, {pool} is the rating board the reading is against, {n} is how many rated entrants it rests on.",
   "common.feedback.another": "Button to send more feedback.",
