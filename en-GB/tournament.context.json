@@ -262,6 +262,7 @@
   "tournament.draft.other.character": "Heading of a stage draft on a player's own phone while the other player, {name}, picks a character.",
   "tournament.draft.other.picks": "Heading of a stage draft on a player's own phone while the other player, {name}, picks the stage.",
   "tournament.draft.picks": "Heading of a set's draft panel: the player {name} picks the stage the next game is played on.",
+  "tournament.draft.picksBlind": "Heading of the stage bans stream overlay while both players pick their characters in secret, each hidden from the other and from the audience until both have picked.",
   "tournament.draft.playing": "Heading of a set's draft panel once the bans settle where game number {n} is played. {stage} is the stage name.",
   "tournament.draft.waiting": "Heading of a stage draft on a player's own phone once they have picked their character and the other player, {name}, has not.",
   "tournament.draft.whichOne": "Prompt in a set's draft before two buttons naming two stages the ruleset treats as one choice. The players say which of the two they play on.",

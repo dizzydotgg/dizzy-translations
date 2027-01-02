@@ -280,6 +280,7 @@
   "tournament.draft.other.character": "{name} is picking a character",
   "tournament.draft.other.picks": "{name} is picking a stage",
   "tournament.draft.picks": "{name} picks a stage",
+  "tournament.draft.picksBlind": "Players are picking characters",
   "tournament.draft.playing": "Game {n}: {stage}",
   "tournament.draft.waiting": "Waiting for {name}",
   "tournament.draft.whichOne": "Which one?",

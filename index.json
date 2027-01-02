@@ -14536,6 +14536,12 @@
         "element": ""
       },
       {
+        "file": "apps/web/components/overlay/draft-card.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
         "file": "apps/web/components/overlay/prematch-card.tsx",
         "grain": "str",
         "attr": "",
@@ -55436,6 +55442,17 @@
       }
     ]
   },
+  "tournament.draft.picksBlind": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "packages/domain/src/overlay/draft-overlay.ts",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "tournament.draft.playing": {
     "accessibleName": false,
     "sites": [
@@ -56626,6 +56643,12 @@
       },
       {
         "file": "apps/web/app/[lang]/[game]/t/[slug]/game-capture-panel.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "packages/domain/src/overlay/draft-overlay.ts",
         "grain": "str",
         "attr": "",
         "element": ""
