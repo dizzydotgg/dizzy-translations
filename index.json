@@ -4557,6 +4557,23 @@
       }
     ]
   },
+  "common.eventPath.label": {
+    "accessibleName": false,
+    "sites": [
+      {
+        "file": "apps/web/app/[lang]/[game]/t/[slug]/page.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      },
+      {
+        "file": "apps/web/app/[lang]/events/[slug]/page.tsx",
+        "grain": "str",
+        "attr": "",
+        "element": ""
+      }
+    ]
+  },
   "common.eventStrength.notRated": {
     "accessibleName": false,
     "sites": [
@@ -59107,17 +59124,6 @@
     "sites": [
       {
         "file": "apps/web/app/[lang]/[game]/t/[slug]/stages-view.tsx",
-        "grain": "str",
-        "attr": "",
-        "element": ""
-      }
-    ]
-  },
-  "tournament.masthead.back.event": {
-    "accessibleName": false,
-    "sites": [
-      {
-        "file": "apps/web/app/[lang]/[game]/t/[slug]/masthead-crumb.tsx",
         "grain": "str",
         "attr": "",
         "element": ""

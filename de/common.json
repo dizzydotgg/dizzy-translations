@@ -280,6 +280,7 @@
   "common.error.tryAgain": "Erneut versuchen",
   "common.eventMeta.entrantsIn": "angemeldet",
   "common.eventMeta.online": "Online",
+  "common.eventPath.label": "",
   "common.eventStrength.notRated": "Noch nicht in {pool} bewertet",
   "common.eventStrength.title": "{value} von {max} in {pool}, basierend auf {n, plural, one {{n} bewertetem Teilnehmer} other {{n} bewerteten Teilnehmern}}",
   "common.feedback.another": "Noch eines senden",
